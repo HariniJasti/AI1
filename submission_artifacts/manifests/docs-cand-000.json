@@ -1,0 +1,170 @@
+{
+ "data_sha256": "a533a03fa1e9fc6b86319c61938319539b45d09a451b31ddedf9f13ae51c2ccd",
+ "docs": [
+  {
+   "content_sha256": "fece3c1dd3efe586d91ebbbfee009ec934918d7666ea8cbb540fe75905469bf0",
+   "doc_id": "docs-classes-004",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 86,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "648b68c838a32d3796067a480146cf130251efe79c7cac4e2f21a6926ffefa49",
+   "doc_id": "docs-classes-007",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 179,
+   "tok_start": 86
+  },
+  {
+   "content_sha256": "45d15cddbc9ed291f4276e81af7ee60afa22654a43d6b0c637748835aa8d8f34",
+   "doc_id": "docs-classes-012",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 267,
+   "tok_start": 179
+  },
+  {
+   "content_sha256": "fb6c26482db0debcb237182e399881b7779b90f98a635190e6a66a1f8f8b2400",
+   "doc_id": "docs-classes-014",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 341,
+   "tok_start": 267
+  },
+  {
+   "content_sha256": "309963c0b16a014a154f10860242e0a62a8bdf2937b1cb4ecab8ecbe95852d9b",
+   "doc_id": "docs-classes-016",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 434,
+   "tok_start": 341
+  },
+  {
+   "content_sha256": "c2e0466ff029bb6b557e5d78c466e4d6738ba562c009186f553e1467611e12ee",
+   "doc_id": "docs-classes-019",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 544,
+   "tok_start": 434
+  },
+  {
+   "content_sha256": "48b1f7a4e527784983a94a1ebea9f15eca21550961c00dfc13359cd5c29af410",
+   "doc_id": "docs-classes-022",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 599,
+   "tok_start": 544
+  },
+  {
+   "content_sha256": "5a8938c0b02e56c275fa5dff1d7c3966c93776732fd37b06aaff1e4f157d17e2",
+   "doc_id": "docs-classes-023",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 653,
+   "tok_start": 599
+  },
+  {
+   "content_sha256": "c0849f557c49334d959280aa762ac0e1f854c9b017db6df4def3e7a5390d2dcc",
+   "doc_id": "docs-classes-030",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 740,
+   "tok_start": 653
+  },
+  {
+   "content_sha256": "b02de6d97e1792b313bcc059754d93ecdb968ec383bc14af88e044be1d3bbb25",
+   "doc_id": "docs-classes-035",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 821,
+   "tok_start": 740
+  },
+  {
+   "content_sha256": "833d77102add4e49c9904856243ac266526395b21b6722ed125974e1ed82298e",
+   "doc_id": "docs-classes-037",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 910,
+   "tok_start": 821
+  },
+  {
+   "content_sha256": "bc05272d2b88ea549bc686783752b903cfaf9ffb51965203590b3be1c03e8284",
+   "doc_id": "docs-classes-039",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 1002,
+   "tok_start": 910
+  },
+  {
+   "content_sha256": "9d99fa603fa2abcc64b835b14378e90e491d3c2dd02e265e590a7a061fdfc955",
+   "doc_id": "docs-classes-045",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 1126,
+   "tok_start": 1002
+  },
+  {
+   "content_sha256": "435bb2ff0c3b18f16a19c7fae600980e5fae6657254b6e7d1b53b3d6c2620696",
+   "doc_id": "docs-classes-046",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 1216,
+   "tok_start": 1126
+  },
+  {
+   "content_sha256": "9ed0616c21b893e27cc82b4c7c13e588418065723c8f97aa6736685ad489dcc9",
+   "doc_id": "docs-classes-047",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 1317,
+   "tok_start": 1216
+  },
+  {
+   "content_sha256": "1e48fb1c8e37be6fcc94270ed0aa9c0af1589e59aabcdccfc1c6a193da9d66e3",
+   "doc_id": "docs-classes-054",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 1421,
+   "tok_start": 1317
+  },
+  {
+   "content_sha256": "0165fbc31fd7365ce18f4111c09f60d99645f89e87a3f87c3c329acbec210c52",
+   "doc_id": "docs-classes-067",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/classes.rst",
+   "tok_end": 1516,
+   "tok_start": 1421
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "docs",
+ "manifest_hash": "03fdc76610cd68d30da77e9744020fc825080f628fb08f99a2bbe996f39a5c3e",
+ "n_docs": 17,
+ "n_tokens": 1516,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "docs-cand-000.bin",
+ "shard_id": "docs-cand-000",
+ "split": "train",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

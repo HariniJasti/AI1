@@ -1,0 +1,50 @@
+{
+ "lanes": {
+  "code": {
+   "capacity": 70144,
+   "fill_ratio": 1.0,
+   "lane": "code",
+   "mean_segments_per_sequence": 1.1496350364963503,
+   "n_sequences": 274,
+   "n_tokens": 70144,
+   "n_truncated_segments": 0,
+   "plan_hash": "4ea00eaf06603ae1da89b96c495616f4fd07d9636a09f8519816a45eeec879ed",
+   "policy": "concat_split"
+  },
+  "docs": {
+   "capacity": 54016,
+   "fill_ratio": 0.7968009478672986,
+   "lane": "docs",
+   "mean_segments_per_sequence": 2.227488151658768,
+   "n_sequences": 211,
+   "n_tokens": 43040,
+   "n_truncated_segments": 0,
+   "plan_hash": "5fe1f9a8948c9a68fb324a390fdd652e577280ece4b36ad61162c85c44934005",
+   "policy": "bin_pack"
+  },
+  "instruct": {
+   "capacity": 365312,
+   "fill_ratio": 0.41776070865452,
+   "lane": "instruct",
+   "mean_segments_per_sequence": 1.0,
+   "n_sequences": 1427,
+   "n_tokens": 152613,
+   "n_truncated_segments": 70,
+   "plan_hash": "f607b2b5269744fe80516930264836efd60be2e3261df9c7c1ffcd5ecc1b58fc",
+   "policy": "single_pad"
+  },
+  "prose": {
+   "capacity": 270080,
+   "fill_ratio": 0.9999592713270142,
+   "lane": "prose",
+   "mean_segments_per_sequence": 1.2303317535545024,
+   "n_sequences": 1055,
+   "n_tokens": 270069,
+   "n_truncated_segments": 0,
+   "plan_hash": "f36e33ffecd5612c8e222e4c49b1257e5086317a9d181d4719d46f509c896a7c",
+   "policy": "concat_split"
+  }
+ },
+ "mixture_plan_hash": "874360f2f8a99094ec7ea9a2374413103e640a829edc1b84ae5df09296073c21",
+ "seq_len": 256
+}

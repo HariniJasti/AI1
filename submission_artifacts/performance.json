@@ -1,0 +1,251 @@
+{
+ "branches": {
+  "exp-instruct": {
+   "branch": "exp-instruct",
+   "loss_bearing_tokens": 13344,
+   "loss_bearing_tokens_per_second": 5492.235,
+   "loss_token_ratio": 0.814453,
+   "mean_step_s": 0.303702,
+   "median_step_s": 0.300158,
+   "n_steps": 8,
+   "packing_utilization": 0.84137,
+   "pad_tokens": 2599,
+   "per_lane": {
+    "code": {
+     "mean_loss": 7.359317,
+     "packing_utilization": 1.0,
+     "real_tokens": 5632,
+     "sequences": 22,
+     "slots": 5632
+    },
+    "docs": {
+     "mean_loss": 7.358454,
+     "packing_utilization": 0.805908,
+     "real_tokens": 3301,
+     "sequences": 16,
+     "slots": 4096
+    },
+    "instruct": {
+     "mean_loss": 7.474419,
+     "packing_utilization": 0.295312,
+     "real_tokens": 756,
+     "sequences": 10,
+     "slots": 2560
+    },
+    "prose": {
+     "mean_loss": 7.148234,
+     "packing_utilization": 1.0,
+     "real_tokens": 4096,
+     "sequences": 16,
+     "slots": 4096
+    }
+   },
+   "per_policy": {
+    "bin_pack": {
+     "mean_loss": 7.358454,
+     "packing_utilization": 0.805908,
+     "real_tokens": 3301,
+     "sequences": 16,
+     "slots": 4096
+    },
+    "concat_split": {
+     "mean_loss": 7.27044,
+     "packing_utilization": 1.0,
+     "real_tokens": 9728,
+     "sequences": 38,
+     "slots": 9728
+    },
+    "single_pad": {
+     "mean_loss": 7.474419,
+     "packing_utilization": 0.295312,
+     "real_tokens": 756,
+     "sequences": 10,
+     "slots": 2560
+    }
+   },
+   "per_stage": {
+    "technical": {
+     "lane_sequences": {
+      "code": 22,
+      "docs": 16,
+      "instruct": 10,
+      "prose": 16
+     },
+     "lane_shares": {
+      "code": 0.34375,
+      "docs": 0.25,
+      "instruct": 0.15625,
+      "prose": 0.25
+     },
+     "loss": 13344,
+     "packing_utilization": 0.84137,
+     "real": 13785,
+     "slots": 16384,
+     "steps": 8,
+     "wall_s": 2.4296
+    }
+   },
+   "real_tokens": 13785,
+   "slots_per_second": 6743.463,
+   "tokens_per_second": 5673.745,
+   "total_slots": 16384,
+   "wall_time_s": 2.4296
+  },
+  "main": {
+   "branch": "main",
+   "loss_bearing_tokens": 198632,
+   "loss_bearing_tokens_per_second": 5837.936,
+   "loss_token_ratio": 0.808236,
+   "mean_step_s": 0.283536,
+   "median_step_s": 0.281042,
+   "n_steps": 120,
+   "packing_utilization": 0.842395,
+   "pad_tokens": 38733,
+   "per_lane": {
+    "code": {
+     "mean_loss": 7.197717,
+     "packing_utilization": 1.0,
+     "real_tokens": 67584,
+     "sequences": 264,
+     "slots": 67584
+    },
+    "docs": {
+     "mean_loss": 7.335641,
+     "packing_utilization": 0.797924,
+     "real_tokens": 44122,
+     "sequences": 216,
+     "slots": 55296
+    },
+    "instruct": {
+     "mean_loss": 7.220571,
+     "packing_utilization": 0.439351,
+     "real_tokens": 21595,
+     "sequences": 192,
+     "slots": 49152
+    },
+    "prose": {
+     "mean_loss": 7.357656,
+     "packing_utilization": 0.999973,
+     "real_tokens": 73726,
+     "sequences": 288,
+     "slots": 73728
+    }
+   },
+   "per_policy": {
+    "bin_pack": {
+     "mean_loss": 7.335641,
+     "packing_utilization": 0.797924,
+     "real_tokens": 44122,
+     "sequences": 216,
+     "slots": 55296
+    },
+    "concat_split": {
+     "mean_loss": 7.281164,
+     "packing_utilization": 0.999986,
+     "real_tokens": 141310,
+     "sequences": 552,
+     "slots": 141312
+    },
+    "single_pad": {
+     "mean_loss": 7.220571,
+     "packing_utilization": 0.439351,
+     "real_tokens": 21595,
+     "sequences": 192,
+     "slots": 49152
+    }
+   },
+   "per_stage": {
+    "alignment": {
+     "lane_sequences": {
+      "code": 88,
+      "docs": 56,
+      "instruct": 128,
+      "prose": 48
+     },
+     "lane_shares": {
+      "code": 0.275,
+      "docs": 0.175,
+      "instruct": 0.4,
+      "prose": 0.15
+     },
+     "loss": 55037,
+     "packing_utilization": 0.734229,
+     "real": 60148,
+     "slots": 81920,
+     "steps": 40,
+     "wall_s": 11.7907
+    },
+    "foundation": {
+     "lane_sequences": {
+      "code": 64,
+      "docs": 80,
+      "instruct": 16,
+      "prose": 160
+     },
+     "lane_shares": {
+      "code": 0.2,
+      "docs": 0.25,
+      "instruct": 0.05,
+      "prose": 0.5
+     },
+     "loss": 73916,
+     "packing_utilization": 0.916833,
+     "real": 75107,
+     "slots": 81920,
+     "steps": 40,
+     "wall_s": 10.711
+    },
+    "technical": {
+     "lane_sequences": {
+      "code": 112,
+      "docs": 80,
+      "instruct": 48,
+      "prose": 80
+     },
+     "lane_shares": {
+      "code": 0.35,
+      "docs": 0.25,
+      "instruct": 0.15,
+      "prose": 0.25
+     },
+     "loss": 69679,
+     "packing_utilization": 0.876123,
+     "real": 71772,
+     "slots": 81920,
+     "steps": 40,
+     "wall_s": 11.5226
+    }
+   },
+   "real_tokens": 207027,
+   "slots_per_second": 7223.062,
+   "tokens_per_second": 6084.671,
+   "total_slots": 245760,
+   "wall_time_s": 34.0244
+  }
+ },
+ "environment": {
+  "cpu_count": 2,
+  "machine": "x86_64",
+  "platform": "Linux-6.18.5-fc-v18-x86_64-with-glibc2.39",
+  "python": "3.11.15",
+  "torch_threads": 2,
+  "torch_version": "2.13.0+cu130"
+ },
+ "headline": {
+  "loss_bearing_tokens_per_second": 5837.936,
+  "packing_utilization": 0.842395,
+  "steps": 120,
+  "tokens_per_second": 6084.671,
+  "wall_time_s": 34.0244
+ },
+ "model": {
+  "batch_seqs": 8,
+  "d_model": 128,
+  "n_head": 4,
+  "n_layer": 4,
+  "seq_len": 256,
+  "vocab_size": 4096
+ },
+ "note": "Every figure is recomputed from ledgers/*.jsonl; the auditor re-derives them independently and compares.",
+ "schema": "tdes-performance-1"
+}

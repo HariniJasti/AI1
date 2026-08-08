@@ -1,0 +1,512 @@
+{
+ "data_sha256": "9bafd287eddaf72a8c7080f05125fc50a8c87822ec42ff483e8ace25d4eb05f2",
+ "docs": [
+  {
+   "content_sha256": "04adf7c142a1734cd3f60befac2d5c02deb34bc3ffc3991d260f4507820e441d",
+   "doc_id": "instruct-01338",
+   "prompt_tokens": 49,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 61,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "3f01570c8fb6152d4e824f314c8c1b41305b186806447c93ce3aad7a43a08319",
+   "doc_id": "instruct-01354",
+   "prompt_tokens": 23,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 178,
+   "tok_start": 61
+  },
+  {
+   "content_sha256": "d674cbf55046fe2ce7637d2cade9a679168cedb09ec02efd629ee6964f579f40",
+   "doc_id": "instruct-01359",
+   "prompt_tokens": 25,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 347,
+   "tok_start": 178
+  },
+  {
+   "content_sha256": "813250d23ed8900329840caa814715dc29dfa9313d6103e02f53082d6479a734",
+   "doc_id": "instruct-01370",
+   "prompt_tokens": 45,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 465,
+   "tok_start": 347
+  },
+  {
+   "content_sha256": "883ea387d9d403eeecde7eb6fc0e0ee7f06a0a5711b5c05b8aeccca030e4f3eb",
+   "doc_id": "instruct-01376",
+   "prompt_tokens": 37,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 517,
+   "tok_start": 465
+  },
+  {
+   "content_sha256": "e4cd47f6d8f5e711aeec6d6fc50a1ad2ea0728ddf308c1e4a4487648a4c3feec",
+   "doc_id": "instruct-01381",
+   "prompt_tokens": 26,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 622,
+   "tok_start": 517
+  },
+  {
+   "content_sha256": "ee9713b394c4ed9ae72c1cc9c47170698b11b7021520e150e415bd3d8d2d0fde",
+   "doc_id": "instruct-01387",
+   "prompt_tokens": 33,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 842,
+   "tok_start": 622
+  },
+  {
+   "content_sha256": "393fb3a32a5f8263000ef1ef37df7f63e0800a23a8b7bf20f388496cdc4d488f",
+   "doc_id": "instruct-01388",
+   "prompt_tokens": 42,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 896,
+   "tok_start": 842
+  },
+  {
+   "content_sha256": "9de2eabea09e171087fd5e4d2ad48e2e6baab77d1a7838934deff3d59ddfb59f",
+   "doc_id": "instruct-01391",
+   "prompt_tokens": 26,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1019,
+   "tok_start": 896
+  },
+  {
+   "content_sha256": "c711b093acbd4703b1d5728eeac804c04266b4b0cdd3a509b19845033f54946e",
+   "doc_id": "instruct-01393",
+   "prompt_tokens": 36,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1064,
+   "tok_start": 1019
+  },
+  {
+   "content_sha256": "588f85623d7456aa11a48d897faad5b0cc34861d20b193353075297841cc872e",
+   "doc_id": "instruct-01404",
+   "prompt_tokens": 31,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1132,
+   "tok_start": 1064
+  },
+  {
+   "content_sha256": "d3c8466cd3b4b2e34a467f422ba748fbda2c0a6e7ac4dd2e90a9516ab163fd3e",
+   "doc_id": "instruct-01407",
+   "prompt_tokens": 40,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1177,
+   "tok_start": 1132
+  },
+  {
+   "content_sha256": "2e153c2bf72615cd27dc87851b8bbb41226ad3bae88c6a895551dface40318e8",
+   "doc_id": "instruct-01412",
+   "prompt_tokens": 35,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1245,
+   "tok_start": 1177
+  },
+  {
+   "content_sha256": "48ad5a70e8a1a3ac21ce241047b227f5c632726cb8c3096a6cad0ddf403cd3f8",
+   "doc_id": "instruct-01413",
+   "prompt_tokens": 22,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1377,
+   "tok_start": 1245
+  },
+  {
+   "content_sha256": "1e7e8bffe40bc537232d3803de51d403b0f9a8d6fc352165bac4e46534d86988",
+   "doc_id": "instruct-01423",
+   "prompt_tokens": 23,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1453,
+   "tok_start": 1377
+  },
+  {
+   "content_sha256": "7eba0fc48c80856229a4c7a0166484cc5f962d23d150e3b2b413045dc66dc80a",
+   "doc_id": "instruct-01424",
+   "prompt_tokens": 26,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1512,
+   "tok_start": 1453
+  },
+  {
+   "content_sha256": "5b623d729de522c91ace3249b3e5cb33d3566af960a75180ee09c7ed135703dd",
+   "doc_id": "instruct-01427",
+   "prompt_tokens": 16,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1554,
+   "tok_start": 1512
+  },
+  {
+   "content_sha256": "810681eef560a776573cc54605950fe09e572b0121f2f3373765851a9e8a0dbd",
+   "doc_id": "instruct-01429",
+   "prompt_tokens": 39,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1615,
+   "tok_start": 1554
+  },
+  {
+   "content_sha256": "8b329d1fbf58c88de1a87337544ec6b97d15b811fbd1df88c77566987131866b",
+   "doc_id": "instruct-01434",
+   "prompt_tokens": 59,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1678,
+   "tok_start": 1615
+  },
+  {
+   "content_sha256": "d493008a28561f891fb47976f2111967f110a7ccfdbc124a8840e44e0778ce1f",
+   "doc_id": "instruct-01435",
+   "prompt_tokens": 39,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1770,
+   "tok_start": 1678
+  },
+  {
+   "content_sha256": "5f7ef45857450b294fbb6616c7520e8c0e54931fd85e5da4f5a6f35594020504",
+   "doc_id": "instruct-01436",
+   "prompt_tokens": 41,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1869,
+   "tok_start": 1770
+  },
+  {
+   "content_sha256": "64004d764a71ae6e24bc3ecf64ffdd567ee530055d0c2daf34905f88a752495f",
+   "doc_id": "instruct-01437",
+   "prompt_tokens": 52,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 1999,
+   "tok_start": 1869
+  },
+  {
+   "content_sha256": "e847dd9e28c968220f9c161dc5134616fd927b9c86d55fcafa259534b95cd05d",
+   "doc_id": "instruct-01440",
+   "prompt_tokens": 35,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 2038,
+   "tok_start": 1999
+  },
+  {
+   "content_sha256": "ce2537de73aec05e2492ae9e2b4d6bf5d1a9a9a8b5474e6afbd7abba44164451",
+   "doc_id": "instruct-01447",
+   "prompt_tokens": 39,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 2110,
+   "tok_start": 2038
+  },
+  {
+   "content_sha256": "77212e9ac9080342dd0d643dccd4f0fc49b3a98fd5f852f88a599aaa97622c67",
+   "doc_id": "instruct-01449",
+   "prompt_tokens": 51,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 2205,
+   "tok_start": 2110
+  },
+  {
+   "content_sha256": "4acf94813f758e6ca3d658a50adc17d6bdb8002baf93e79b91ed7b2776f439fc",
+   "doc_id": "instruct-01455",
+   "prompt_tokens": 77,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 2423,
+   "tok_start": 2205
+  },
+  {
+   "content_sha256": "6f195d38fdd614de66747d494588992229aa065a7c69cc4f8b681eea7142847e",
+   "doc_id": "instruct-01465",
+   "prompt_tokens": 20,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 2570,
+   "tok_start": 2423
+  },
+  {
+   "content_sha256": "a257ec5e11ba7f71d426edab1c8dc3435fd6978829bf070d22525953b5f48180",
+   "doc_id": "instruct-01470",
+   "prompt_tokens": 31,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 2707,
+   "tok_start": 2570
+  },
+  {
+   "content_sha256": "6fc3ab51faa8bdb56085a5ad2cab09fec004217599c2c37f9816d3ed1161d055",
+   "doc_id": "instruct-01474",
+   "prompt_tokens": 39,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 2756,
+   "tok_start": 2707
+  },
+  {
+   "content_sha256": "ca3c83852a0e710372047f05315bde23f97da15e2281441937aa9e0b3dff48a3",
+   "doc_id": "instruct-01481",
+   "prompt_tokens": 52,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 2830,
+   "tok_start": 2756
+  },
+  {
+   "content_sha256": "70cc893ce2898094012256f11506301ccf13bec01ad4c0a3ae0f21eaa7886c80",
+   "doc_id": "instruct-01482",
+   "prompt_tokens": 21,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 2880,
+   "tok_start": 2830
+  },
+  {
+   "content_sha256": "c5370382d61e8483d0d04e51e0fa5c18d834ad16d1de781d3bdd479f12df2d92",
+   "doc_id": "instruct-01495",
+   "prompt_tokens": 30,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 2969,
+   "tok_start": 2880
+  },
+  {
+   "content_sha256": "13c6c667366e1725ca1c6aa02b2dde8b69ff3e90d78b117a4625b518c79055d5",
+   "doc_id": "instruct-01496",
+   "prompt_tokens": 21,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 3021,
+   "tok_start": 2969
+  },
+  {
+   "content_sha256": "5cbd48d0885bac87f18e7a407624283c58eb7579d4a5b23e40fb2fbe001b4df8",
+   "doc_id": "instruct-01497",
+   "prompt_tokens": 25,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 3166,
+   "tok_start": 3021
+  },
+  {
+   "content_sha256": "ed1011cc7c05d09573fe92257bea08def31cbb5a702d4c4406b9dc14d17ad1de",
+   "doc_id": "instruct-01499",
+   "prompt_tokens": 38,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 3416,
+   "tok_start": 3166
+  },
+  {
+   "content_sha256": "5d9d1698fca30e7189b604e42866fa5659bb8c3feb056a721e72c94d105361c6",
+   "doc_id": "instruct-01501",
+   "prompt_tokens": 24,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 3582,
+   "tok_start": 3416
+  },
+  {
+   "content_sha256": "843ec437a82f71cefb1dbba0bf8aabe8de855de4af7cfc95fe804fa74c46135b",
+   "doc_id": "instruct-01504",
+   "prompt_tokens": 25,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 3830,
+   "tok_start": 3582
+  },
+  {
+   "content_sha256": "f15965c6d27fa8254595aafeecec2f17c065fa98d359f209b6c38d39ccafe193",
+   "doc_id": "instruct-01512",
+   "prompt_tokens": 22,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 3892,
+   "tok_start": 3830
+  },
+  {
+   "content_sha256": "767a2b7c2374c81b3b49161e2e35071ba4c6839986ac1421927c4d67c61cdf22",
+   "doc_id": "instruct-01517",
+   "prompt_tokens": 25,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 4013,
+   "tok_start": 3892
+  },
+  {
+   "content_sha256": "9d592145ae66c3765fb93c207a5b9971eeb83b331629a3eb641ce0f5932f2ed6",
+   "doc_id": "instruct-01520",
+   "prompt_tokens": 22,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 4069,
+   "tok_start": 4013
+  },
+  {
+   "content_sha256": "61a2bcc5ab7124049ca7ffdc6732abbb519cf098c9dd87e3815bdc369fada1f2",
+   "doc_id": "instruct-01521",
+   "prompt_tokens": 23,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 4329,
+   "tok_start": 4069
+  },
+  {
+   "content_sha256": "e3c24cbe715c9f9f99ef67e32020e511e8c955e78511c3095a991bb43c039358",
+   "doc_id": "instruct-01529",
+   "prompt_tokens": 26,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 4473,
+   "tok_start": 4329
+  },
+  {
+   "content_sha256": "2a49c2f8a9b5ae779e761b61a3c3381eaba55d4af6f350849c8c14159eddb2f4",
+   "doc_id": "instruct-01530",
+   "prompt_tokens": 44,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 4534,
+   "tok_start": 4473
+  },
+  {
+   "content_sha256": "706895514c1901f443928ed79be11e9e279625c69a57f9666fe711389596d63f",
+   "doc_id": "instruct-01533",
+   "prompt_tokens": 28,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 4636,
+   "tok_start": 4534
+  },
+  {
+   "content_sha256": "578cdf4f0aed4dd39e4cf903a1b2c608046b88276efcdd92ae5ff26d7c772e0f",
+   "doc_id": "instruct-01546",
+   "prompt_tokens": 16,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 4662,
+   "tok_start": 4636
+  },
+  {
+   "content_sha256": "86d84c9f749e79a091d9bfdc73ea10568c134168aaed1e84c378f87746517915",
+   "doc_id": "instruct-01557",
+   "prompt_tokens": 36,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 4721,
+   "tok_start": 4662
+  },
+  {
+   "content_sha256": "d41ef066a65c4e3c3d4937c86532402875beee25034adf17d6286ca38fef9812",
+   "doc_id": "instruct-01566",
+   "prompt_tokens": 30,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 4777,
+   "tok_start": 4721
+  },
+  {
+   "content_sha256": "f5f12937df1486981f7ebc28ea394bbf4a64426962d9509c337ecb5debe8789e",
+   "doc_id": "instruct-01568",
+   "prompt_tokens": 41,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 4825,
+   "tok_start": 4777
+  },
+  {
+   "content_sha256": "cd514d773213e24bc823b65db3a71ab3b22e4885124880e121d2dcee6d9a563e",
+   "doc_id": "instruct-01571",
+   "prompt_tokens": 22,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 5055,
+   "tok_start": 4825
+  },
+  {
+   "content_sha256": "38bfbba2111113ce9b4a69e24e83a8613b14f4fc642aca9218aeeab30525e7c5",
+   "doc_id": "instruct-01574",
+   "prompt_tokens": 26,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 5277,
+   "tok_start": 5055
+  },
+  {
+   "content_sha256": "3266f09358d97736f1db8ff89c83bcb4ec81d30ff100a70eddbaa9fa341b8f00",
+   "doc_id": "instruct-01585",
+   "prompt_tokens": 35,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 5320,
+   "tok_start": 5277
+  },
+  {
+   "content_sha256": "b56b8721eaf6bf904b97cbe4b114084cf70bfed8098a34c755f912a4d98809b9",
+   "doc_id": "instruct-01592",
+   "prompt_tokens": 36,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 5461,
+   "tok_start": 5320
+  },
+  {
+   "content_sha256": "b8ceaa84051ae3ad6f5d15f4f89d2860ddaafd8a9db920d958d28492b6e32407",
+   "doc_id": "instruct-01595",
+   "prompt_tokens": 49,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 5532,
+   "tok_start": 5461
+  },
+  {
+   "content_sha256": "88655f26ae0c9220f020e67908354a0aadcdd7eeac0698f15f93b5a9cde5a067",
+   "doc_id": "instruct-01596",
+   "prompt_tokens": 33,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 5575,
+   "tok_start": 5532
+  },
+  {
+   "content_sha256": "be6e1a3daf0e656084b63e78e878f0af63d3a12331fbab9df8f2046d17650107",
+   "doc_id": "instruct-01600",
+   "prompt_tokens": 56,
+   "provenance": "original",
+   "source": "stanford_alpaca",
+   "tok_end": 5677,
+   "tok_start": 5575
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "instruct",
+ "manifest_hash": "07124721c50623f38b0c12fb6a9ede2d47c32c103ee69efb683d4b9f8c9c9290",
+ "n_docs": 55,
+ "n_tokens": 5677,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "instruct-cand-005.bin",
+ "shard_id": "instruct-cand-005",
+ "split": "train",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

@@ -1,0 +1,199 @@
+{
+ "admitted_shard_ids": [
+  "code-base-000",
+  "code-base-001",
+  "code-base-002",
+  "code-base-003",
+  "code-cand-000",
+  "code-cand-001",
+  "docs-base-000",
+  "docs-base-001",
+  "docs-base-002",
+  "docs-base-003",
+  "docs-cand-000",
+  "docs-cand-001",
+  "docs-cand-002",
+  "docs-cand-003",
+  "docs-cand-004",
+  "docs-cand-005",
+  "docs-cand-006",
+  "docs-cand-007",
+  "instruct-base-000",
+  "instruct-base-001",
+  "instruct-base-002",
+  "instruct-base-003",
+  "instruct-cand-006",
+  "instruct-cand-007",
+  "prose-base-000",
+  "prose-base-001",
+  "prose-base-002",
+  "prose-base-003",
+  "prose-cand-003",
+  "prose-cand-005",
+  "prose-cand-007"
+ ],
+ "blocked_shards": [
+  {
+   "lane": "code",
+   "n_tokens": 6931,
+   "reason": "split_not_train",
+   "shard_id": "code-eval-000",
+   "split": "eval"
+  },
+  {
+   "lane": "code",
+   "n_tokens": 6931,
+   "reason": "split_not_train",
+   "shard_id": "code-eval-000",
+   "split": "eval"
+  },
+  {
+   "lane": "code",
+   "n_tokens": 2315,
+   "reason": "split_not_train",
+   "shard_id": "code-val-000",
+   "split": "val"
+  },
+  {
+   "lane": "code",
+   "n_tokens": 2315,
+   "reason": "split_not_train",
+   "shard_id": "code-val-000",
+   "split": "val"
+  },
+  {
+   "lane": "docs",
+   "n_tokens": 3052,
+   "reason": "split_not_train",
+   "shard_id": "docs-eval-000",
+   "split": "eval"
+  },
+  {
+   "lane": "docs",
+   "n_tokens": 3052,
+   "reason": "split_not_train",
+   "shard_id": "docs-eval-000",
+   "split": "eval"
+  },
+  {
+   "lane": "docs",
+   "n_tokens": 2963,
+   "reason": "split_not_train",
+   "shard_id": "docs-val-000",
+   "split": "val"
+  },
+  {
+   "lane": "docs",
+   "n_tokens": 2963,
+   "reason": "split_not_train",
+   "shard_id": "docs-val-000",
+   "split": "val"
+  },
+  {
+   "lane": "instruct",
+   "n_tokens": 15304,
+   "reason": "split_not_train",
+   "shard_id": "instruct-eval-000",
+   "split": "eval"
+  },
+  {
+   "lane": "instruct",
+   "n_tokens": 15304,
+   "reason": "split_not_train",
+   "shard_id": "instruct-eval-000",
+   "split": "eval"
+  },
+  {
+   "lane": "instruct",
+   "n_tokens": 12525,
+   "reason": "split_not_train",
+   "shard_id": "instruct-val-000",
+   "split": "val"
+  },
+  {
+   "lane": "instruct",
+   "n_tokens": 12525,
+   "reason": "split_not_train",
+   "shard_id": "instruct-val-000",
+   "split": "val"
+  },
+  {
+   "lane": "prose",
+   "n_tokens": 24514,
+   "reason": "split_not_train",
+   "shard_id": "prose-eval-000",
+   "split": "eval"
+  },
+  {
+   "lane": "prose",
+   "n_tokens": 24514,
+   "reason": "split_not_train",
+   "shard_id": "prose-eval-000",
+   "split": "eval"
+  },
+  {
+   "lane": "prose",
+   "n_tokens": 23894,
+   "reason": "split_not_train",
+   "shard_id": "prose-val-000",
+   "split": "val"
+  },
+  {
+   "lane": "prose",
+   "n_tokens": 23894,
+   "reason": "split_not_train",
+   "shard_id": "prose-val-000",
+   "split": "val"
+  }
+ ],
+ "contaminated_docs": [
+  {
+   "content_sha256": "343c85556bd25ea332562d67d338ca6d5615e160af219bd23d3e06884d3fa610",
+   "doc_id": "candidate-contaminated-00",
+   "provenance": "copy_of:code-dataclasses-006",
+   "reason": "holdout_content_hash_match",
+   "shard_id": "code-cand-contaminated"
+  },
+  {
+   "content_sha256": "a63ce434d22361eb14a7b35905666d5948330eeca8d67d057f496d008f467e28",
+   "doc_id": "candidate-contaminated-01",
+   "provenance": "copy_of:code-statistics-002",
+   "reason": "holdout_content_hash_match",
+   "shard_id": "code-cand-contaminated"
+  },
+  {
+   "content_sha256": "243ee563822a890f28354990522f1e9f1c927fe3a95e15da252bf13ace463c02",
+   "doc_id": "candidate-contaminated-02",
+   "provenance": "copy_of:code-textwrap-000",
+   "reason": "holdout_content_hash_match",
+   "shard_id": "code-cand-contaminated"
+  }
+ ],
+ "holdout_shard_ids": [
+  "code-eval-000",
+  "code-val-000",
+  "docs-eval-000",
+  "docs-val-000",
+  "instruct-eval-000",
+  "instruct-val-000",
+  "prose-eval-000",
+  "prose-val-000"
+ ],
+ "n_holdout_content_hashes": 356,
+ "planted_contaminants": [
+  "candidate-contaminated-00",
+  "candidate-contaminated-01",
+  "candidate-contaminated-02"
+ ],
+ "runtime_probe": {
+  "attempted": 1,
+  "error": "firewall_probe: held-out shard 'code-eval-000' reached a loss-bearing batch",
+  "raised": true,
+  "shard_id": "code-eval-000"
+ },
+ "structural_probe": {
+  "attempted": 8,
+  "blocked": 8,
+  "survivors": []
+ }
+}

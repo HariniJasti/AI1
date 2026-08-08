@@ -1,0 +1,80 @@
+{
+ "data_sha256": "729cdf9ca98f690ff505639123f44b64f08e1cfc4f1597d77702f9ff8d1119f5",
+ "docs": [
+  {
+   "content_sha256": "38183b3d19f2e261cd4bc32bd6ec96cbc4200701f465ba25c2b3c52d9a5ef85c",
+   "doc_id": "code-csv-000",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/csv.py",
+   "tok_end": 1453,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "e928d4289a39c796fb8a01e426c68975d3bad8919e4013bac00547ebe96851e3",
+   "doc_id": "code-csv-001",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/csv.py",
+   "tok_end": 5467,
+   "tok_start": 1453
+  },
+  {
+   "content_sha256": "cf085f9cc6bced74c82169ef7ba9042710fcf6c9a7540b9ab741c89aa07d4e7f",
+   "doc_id": "code-dataclasses-000",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 7160,
+   "tok_start": 5467
+  },
+  {
+   "content_sha256": "a28ebe788f8821f3887ef59d1c14ae4b0d166b50ce204498859acd6bcee326f6",
+   "doc_id": "code-dataclasses-001",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 8123,
+   "tok_start": 7160
+  },
+  {
+   "content_sha256": "80989d287a7e974b389bb990ab699f5378f440c9016e6d1f5a595c03978c717f",
+   "doc_id": "code-dataclasses-002",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 9246,
+   "tok_start": 8123
+  },
+  {
+   "content_sha256": "d896da5eed4aac801f35ff613bece23ae0afd02db59fd7ba441e984047f164b2",
+   "doc_id": "code-dataclasses-003",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 9995,
+   "tok_start": 9246
+  },
+  {
+   "content_sha256": "31883c358cd701c30b34d3fa4022ad12a1674fedb35d29a4b04bc3f005a12853",
+   "doc_id": "code-dataclasses-004",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 11552,
+   "tok_start": 9995
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "code",
+ "manifest_hash": "2c9d4302d0618add093b7b0d7351a68c5296d950ada68d0794607cd25ddae72e",
+ "n_docs": 7,
+ "n_tokens": 11552,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "code-base-000.bin",
+ "shard_id": "code-base-000",
+ "split": "train",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

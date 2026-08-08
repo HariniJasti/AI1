@@ -1,0 +1,71 @@
+{
+ "data_sha256": "156dfa8db405d2d29933a5dfff13647f59b17cebf0de72536db5c846a54f50b7",
+ "docs": [
+  {
+   "content_sha256": "ed49059b76e2c4680352985b7ee09c2cec2f986a6c2e6dc77f7db6d915602b01",
+   "doc_id": "prose-0305",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 1068,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "c9b95f8dd573de6792d6bf8c15a63048a1ef5032408aa2108373885ef63859f8",
+   "doc_id": "prose-0309",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 2078,
+   "tok_start": 1068
+  },
+  {
+   "content_sha256": "5dc787df277d641d981fb8a56549ada711182ee781544a8ba171df56c12be71b",
+   "doc_id": "prose-0330",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 3206,
+   "tok_start": 2078
+  },
+  {
+   "content_sha256": "d751a01f9e4b73f7473a4e2cece554f745ba1c1ef4f05d746fcedc82bae545d1",
+   "doc_id": "prose-0336",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 4275,
+   "tok_start": 3206
+  },
+  {
+   "content_sha256": "219a7c672b23498f5a4faaaaa54c1844c539bec246a9649014d3720fed82e1f2",
+   "doc_id": "prose-0337",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 5348,
+   "tok_start": 4275
+  },
+  {
+   "content_sha256": "c28954141244c187530a89fd7f8e343b691d23fa2ae2297255223990d289c3be",
+   "doc_id": "prose-0338",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 6500,
+   "tok_start": 5348
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "prose",
+ "manifest_hash": "371fed501ff6b2bea709603840925a02c5d2dc4e20879e12bce2e2c42276b7d1",
+ "n_docs": 6,
+ "n_tokens": 6500,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "prose-cand-007.bin",
+ "shard_id": "prose-cand-007",
+ "split": "train",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

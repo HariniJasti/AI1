@@ -1,0 +1,41 @@
+{
+ "branch": "main",
+ "config_hash": "932c4099fd5aed50664dc8e5ce60b241857d71b54f1085aa7c792088af42a666",
+ "expected_next_batch": {
+  "batch_hash": null,
+  "batch_id": null,
+  "note": "curriculum exhausted",
+  "plan_hash": null,
+  "step": 120
+ },
+ "fork_from_step": null,
+ "ledger_offsets": {
+  "consumption": {
+   "count": 120,
+   "head": "240cd04494f777e483d131324d34cc303460df5f369f1ef02a2a2f6bd94e3be7",
+   "ledger": "consumption_main"
+  },
+  "learning": {
+   "count": 120,
+   "head": "2bc2c75cf8c324f834062f618e4923133bdfc7dc71e9aa706db5cc4ebd405319",
+   "ledger": "learning_main"
+  }
+ },
+ "loss_tokens_seen": 198632,
+ "manifest_index_hash": "a53b83e662f32352f37722cb7060a1419c260e09a2db981e7d0f5b9b789bebb6",
+ "meta_hash": "098959a7416296809f3530d574aa2ba1eb9f83ed1dbb18bea7db0aef4bcc1352",
+ "mixture_plan_hash": "874360f2f8a99094ec7ea9a2374413103e640a829edc1b84ae5df09296073c21",
+ "model_state_hash": "fbe34ac207be49f4af566f6eb27bcd30936e6aa9086d392eca7b87fbb52ed36f",
+ "name": "ckpt_main_step000119",
+ "next_step": 120,
+ "optim_state_hash": "a0509470fa83758ee40fa05d89f5776bf9bf098bc001ac6ef38fd7170d3cf878",
+ "parent_run_id": null,
+ "pt_file": "ckpt_main_step000119.pt",
+ "pt_sha256": "7623332803897337bb3af29d7ffca2b8b9c137ac3b59a900f53a89321d4a503f",
+ "run_id": "run-b",
+ "schema": "tdes-checkpoint-1",
+ "stage": "alignment",
+ "step": 119,
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokens_seen": 207027
+}

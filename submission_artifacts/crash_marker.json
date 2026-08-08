@@ -1,0 +1,9 @@
+{
+ "batch_id": "main-b000071",
+ "branch": "main",
+ "consumption_records_at_crash": 72,
+ "learning_records_at_crash": 71,
+ "run_id": "run-a",
+ "signal": "SIGKILL",
+ "step": 71
+}

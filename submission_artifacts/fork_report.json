@@ -1,0 +1,42 @@
+{
+ "branch": "exp-instruct",
+ "branch_steps": [
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47
+ ],
+ "divergent_batches": [
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47
+ ],
+ "diverges_after_fork": true,
+ "example": {
+  "branch_batch_hash": "f3596dc8f1a964a4",
+  "parent_batch_hash": "770632474dc4abfe",
+  "step": 40
+ },
+ "fork_from_step": 39,
+ "identical_batches": [],
+ "overlapping_steps": [
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47
+ ],
+ "parent": "main"
+}

@@ -1,0 +1,89 @@
+{
+ "data_sha256": "9967ca5dd9d22d0b382bffe38218a81b8324952c5e79c65c61fdb83370d17744",
+ "docs": [
+  {
+   "content_sha256": "f1cf7b85fc36b5da249813fc5ab97d9464f8cc1bc817f7146206fa2713e35999",
+   "doc_id": "code-bisect-000",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/bisect.py",
+   "tok_end": 1144,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "e13e15c021ab03f118b8b6f0d1d3c2cc60b31ee8b0f5e8f21ba022129e37ccd1",
+   "doc_id": "code-dataclasses-007",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 3341,
+   "tok_start": 1144
+  },
+  {
+   "content_sha256": "992f445e3887a00c8168183b77223c80dcf989760f702c54479a294758c76824",
+   "doc_id": "code-dataclasses-011",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 4198,
+   "tok_start": 3341
+  },
+  {
+   "content_sha256": "f31f87bd27e352deca345eab4ded772babb1da658016fa79b025ea3e8c6ac438",
+   "doc_id": "code-dataclasses-013",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 5961,
+   "tok_start": 4198
+  },
+  {
+   "content_sha256": "74fdf936a92e094b59de86e5af97c62842ded6da3145c436aa7e543b55cb625b",
+   "doc_id": "code-fractions-002",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/fractions.py",
+   "tok_end": 15609,
+   "tok_start": 5961
+  },
+  {
+   "content_sha256": "2a29e0adee584dc76251afef1236d7bedf250aca27911f91a4d442133ce81117",
+   "doc_id": "code-graphlib-000",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/graphlib.py",
+   "tok_end": 18302,
+   "tok_start": 15609
+  },
+  {
+   "content_sha256": "00cba41af767e73e5c01cb7054faf8cda6a844905e26604506a6b90fe5709ce9",
+   "doc_id": "code-heapq-000",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/heapq.py",
+   "tok_end": 20323,
+   "tok_start": 18302
+  },
+  {
+   "content_sha256": "9c578faa5668b417a2c52e8c64969af22ad14123e9fea7fa2dccfc776a20f810",
+   "doc_id": "code-heapq-001",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/heapq.py",
+   "tok_end": 21284,
+   "tok_start": 20323
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "code",
+ "manifest_hash": "bcf722056477de98ef7a9b9bb5015a19d62b79c29bfa254109f6937e4342c5f3",
+ "n_docs": 8,
+ "n_tokens": 21284,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "code-cand-000.bin",
+ "shard_id": "code-cand-000",
+ "split": "train",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

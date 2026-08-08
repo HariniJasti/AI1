@@ -1,0 +1,35 @@
+{
+ "data_sha256": "2fe6a346d5557f1f3fa5bdf712372610cfcd1341571c733c80b8ccbb34ece4de",
+ "docs": [
+  {
+   "content_sha256": "5ec9fa38229428cabbb882f760183b950afaaf1ea6b729cf8314778a58f5d242",
+   "doc_id": "code-fractions-001",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/fractions.py",
+   "tok_end": 1226,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "10b842ca39ad326774188f2e59f503600e3ae6b6cd245819464c984e73096b35",
+   "doc_id": "code-statistics-007",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/statistics.py",
+   "tok_end": 2315,
+   "tok_start": 1226
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "code",
+ "manifest_hash": "375ff3b34157328611e4d84b5364dffdaf77491df574965c2da99ae264b5c7e6",
+ "n_docs": 2,
+ "n_tokens": 2315,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "code-val-000.bin",
+ "shard_id": "code-val-000",
+ "split": "val",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

@@ -1,0 +1,80 @@
+{
+ "data_sha256": "a1d9f521ab1b40df3d7c676a2387699836f2c5d0065ce6b31e5bb3c014cf77b4",
+ "docs": [
+  {
+   "content_sha256": "3fe4d9c7867fa1c1f0b8de64c1174dc07c1421ecac3573bd233d6b648caf5833",
+   "doc_id": "code-dataclasses-005",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 1025,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "31728d709bc09c4f2aca55d4fc86580dd52d5191b6a1200553c61868b5215939",
+   "doc_id": "code-dataclasses-008",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 1893,
+   "tok_start": 1025
+  },
+  {
+   "content_sha256": "8fbe31414701be20ea7dfc4503bc91d18f95fe312b0da19d28241449b00b2826",
+   "doc_id": "code-dataclasses-009",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 5041,
+   "tok_start": 1893
+  },
+  {
+   "content_sha256": "72a04301e60b0b87f286aef0ca95f5622075b81f600615bef982647f91926f2f",
+   "doc_id": "code-dataclasses-010",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 6102,
+   "tok_start": 5041
+  },
+  {
+   "content_sha256": "6f5d0a07cdc15028a5d026e704d7d4b373dc2823f75a6eb1b39f2c7ce72e1dee",
+   "doc_id": "code-dataclasses-012",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 6870,
+   "tok_start": 6102
+  },
+  {
+   "content_sha256": "0eb83283413dcfebb206678be7137eeeb07843d9fa1cb53e2206feaac031e32e",
+   "doc_id": "code-dataclasses-014",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 7410,
+   "tok_start": 6870
+  },
+  {
+   "content_sha256": "028ca125867b91e74417724639b7d8b48d1d3bf73ea17a6814571e0cacf35527",
+   "doc_id": "code-fractions-000",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/fractions.py",
+   "tok_end": 8495,
+   "tok_start": 7410
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "code",
+ "manifest_hash": "7a6c40c8508e3bc4bc112a0fabc6a644e33b4a86eae69cefdcdc23eaa1fa9321",
+ "n_docs": 7,
+ "n_tokens": 8495,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "code-base-001.bin",
+ "shard_id": "code-base-001",
+ "split": "train",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

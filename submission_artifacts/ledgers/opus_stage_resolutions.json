@@ -1,0 +1,76 @@
+[
+ {
+  "floors": {
+   "code": 0.1,
+   "docs": 0.1,
+   "instruct": 0.05,
+   "prose": 0.15
+  },
+  "overrides": [],
+  "requested": {
+   "code": 0.2,
+   "docs": 0.25,
+   "instruct": 0.05,
+   "prose": 0.5
+  },
+  "resolved": {
+   "code": 0.2,
+   "docs": 0.25,
+   "instruct": 0.05,
+   "prose": 0.5
+  },
+  "stage": "foundation"
+ },
+ {
+  "floors": {
+   "code": 0.1,
+   "docs": 0.1,
+   "instruct": 0.05,
+   "prose": 0.15
+  },
+  "overrides": [],
+  "requested": {
+   "code": 0.35,
+   "docs": 0.25,
+   "instruct": 0.15,
+   "prose": 0.25
+  },
+  "resolved": {
+   "code": 0.35,
+   "docs": 0.25,
+   "instruct": 0.15,
+   "prose": 0.25
+  },
+  "stage": "technical"
+ },
+ {
+  "floors": {
+   "code": 0.1,
+   "docs": 0.1,
+   "instruct": 0.05,
+   "prose": 0.15
+  },
+  "overrides": [
+   {
+    "lane": "prose",
+    "protected_floor": 0.15,
+    "reason": "requested share below protected floor",
+    "requested_share": 0.05,
+    "resolved_share": 0.15
+   }
+  ],
+  "requested": {
+   "code": 0.3,
+   "docs": 0.2,
+   "instruct": 0.45,
+   "prose": 0.05
+  },
+  "resolved": {
+   "code": 0.268421052632,
+   "docs": 0.178947368421,
+   "instruct": 0.402631578947,
+   "prose": 0.15
+  },
+  "stage": "alignment"
+ }
+]

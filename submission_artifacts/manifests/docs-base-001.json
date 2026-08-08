@@ -1,0 +1,782 @@
+{
+ "data_sha256": "3629242f280a885826b58a477c5bdc9c938c21f956306135d651c5aeaac8d21e",
+ "docs": [
+  {
+   "content_sha256": "c0e6f04c88647f29d44419b13c996d1cf3d38bdb008f45098547bb2d8cefba3f",
+   "doc_id": "docs-controlflow-028",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 78,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "d31a97dea8991f033045aaf5626701d98aac1ec4a774daf04e6f0b63395623a0",
+   "doc_id": "docs-controlflow-030",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 175,
+   "tok_start": 78
+  },
+  {
+   "content_sha256": "94b93b6048076508c3af71a3439efafe6d9d6097f6dc2e4b52b2124f074d9a43",
+   "doc_id": "docs-controlflow-031",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 265,
+   "tok_start": 175
+  },
+  {
+   "content_sha256": "5f020af42ab48db6c9fda115d5d63964e7666af1aeee58fa786d0e963ad06358",
+   "doc_id": "docs-controlflow-033",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 357,
+   "tok_start": 265
+  },
+  {
+   "content_sha256": "3983d8666aed0ae6db0f901f3951212c6eb34ad86fb81ca90b74d891cd72d247",
+   "doc_id": "docs-controlflow-035",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 467,
+   "tok_start": 357
+  },
+  {
+   "content_sha256": "1ee1e5f60996f2dd14a793c84fb1e60d731102789073f53639634292befa4e69",
+   "doc_id": "docs-controlflow-036",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 562,
+   "tok_start": 467
+  },
+  {
+   "content_sha256": "903ccef6b512ec13845ce42b4f417217119345a3b79c441da6144bb7f7b559d4",
+   "doc_id": "docs-controlflow-037",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 670,
+   "tok_start": 562
+  },
+  {
+   "content_sha256": "24d137560a5babd96d393b06ff680616fed98c7a51eac415ee2e6a4448917992",
+   "doc_id": "docs-controlflow-042",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 775,
+   "tok_start": 670
+  },
+  {
+   "content_sha256": "d5a74822fa1267598a7a67bd1e147caef660a88440c65c39cf95de67541e454d",
+   "doc_id": "docs-controlflow-044",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 877,
+   "tok_start": 775
+  },
+  {
+   "content_sha256": "215e9b211828ba3e17661311614c3bd5ebc4ce5bda9097edf3e1ad097058bab9",
+   "doc_id": "docs-controlflow-045",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 939,
+   "tok_start": 877
+  },
+  {
+   "content_sha256": "b6f27b36eb7543a714a33c9f435cb537bbd1ce70401c7be77534724c49dd6870",
+   "doc_id": "docs-controlflow-046",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 1045,
+   "tok_start": 939
+  },
+  {
+   "content_sha256": "2e1d0118205e1761f43892b3368cc21f514a4681b93c0cabfd0cf40deef75a8b",
+   "doc_id": "docs-controlflow-047",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 1128,
+   "tok_start": 1045
+  },
+  {
+   "content_sha256": "88326d0585c5fda32c5e93856895db8530036b05ff47820097424318fdc874c1",
+   "doc_id": "docs-controlflow-048",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 1220,
+   "tok_start": 1128
+  },
+  {
+   "content_sha256": "24086e1f57aec0316b4c1a7803fcb5f1a8356ef2e98c73cb58ff223cb5a1444e",
+   "doc_id": "docs-controlflow-049",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 1306,
+   "tok_start": 1220
+  },
+  {
+   "content_sha256": "ff1774719511869341f75f5abfeb7f0814ceb4ed7a832bd9a4e3ebf6170cd68c",
+   "doc_id": "docs-controlflow-051",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 1376,
+   "tok_start": 1306
+  },
+  {
+   "content_sha256": "439c02ea908f3aaba9b79ebe0d40f12686ac0e038a39ea308f11813efe9d75e0",
+   "doc_id": "docs-controlflow-052",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 1479,
+   "tok_start": 1376
+  },
+  {
+   "content_sha256": "c0ae5e8a0385888f4f79664eb031b0e44f7fcfdae9adb588fb520cc910c5ff2b",
+   "doc_id": "docs-controlflow-053",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 1579,
+   "tok_start": 1479
+  },
+  {
+   "content_sha256": "7b9dab5e2051711350a6ed62db48641943511d50035079cfdce400adb43104d1",
+   "doc_id": "docs-controlflow-054",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 1646,
+   "tok_start": 1579
+  },
+  {
+   "content_sha256": "20b68f268ee99f3cf3c4d2d0bec271317cf73372e603d99c3e8c6cd290107e60",
+   "doc_id": "docs-controlflow-056",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 1703,
+   "tok_start": 1646
+  },
+  {
+   "content_sha256": "be709884c6111ce726f72cf6b354067faf29169963763e202b9b96e53c10cce9",
+   "doc_id": "docs-controlflow-057",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 1786,
+   "tok_start": 1703
+  },
+  {
+   "content_sha256": "087333af776aeceecd5c8ecc2aa7b93a95380e62660fad5fc0fb4b5a591c6479",
+   "doc_id": "docs-controlflow-058",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 1891,
+   "tok_start": 1786
+  },
+  {
+   "content_sha256": "0bb727a29649a9616611a0c08fb47a910beb22eee584af09337b9ba537f3f721",
+   "doc_id": "docs-controlflow-060",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 1992,
+   "tok_start": 1891
+  },
+  {
+   "content_sha256": "d136c6fdd80d48128bdbca1968967374d0ca4af07bf1c06e59c6b8ec26c361ea",
+   "doc_id": "docs-controlflow-061",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 2095,
+   "tok_start": 1992
+  },
+  {
+   "content_sha256": "bff7ff3751942a1f0595d16d48d478e7d6b3fcc4a5159536e7231b6eb255ecc6",
+   "doc_id": "docs-controlflow-062",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 2147,
+   "tok_start": 2095
+  },
+  {
+   "content_sha256": "a3cc09ddc9d489005e634238131b0b1f810487f6ac8eb10ef983ac414790d7e9",
+   "doc_id": "docs-controlflow-064",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 2231,
+   "tok_start": 2147
+  },
+  {
+   "content_sha256": "23bb7171a2069aa42a623a0d3eb85dde4bd0468e3c736c10cb6089888d055726",
+   "doc_id": "docs-controlflow-065",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 2339,
+   "tok_start": 2231
+  },
+  {
+   "content_sha256": "075961339fbb9122c620bbbffeb5fb4b3801b563e0c7341c9928115e28e0f71d",
+   "doc_id": "docs-controlflow-067",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 2433,
+   "tok_start": 2339
+  },
+  {
+   "content_sha256": "d879a72f55f530a62e23ed5b6ac70789cb446192bdcf5dbf9cbe163673a480f2",
+   "doc_id": "docs-controlflow-069",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 2530,
+   "tok_start": 2433
+  },
+  {
+   "content_sha256": "253dc92e5b88d25a665d9fd6d0b78fc23d2624e6a1f763d76197f0ce0cf9559c",
+   "doc_id": "docs-controlflow-070",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 2638,
+   "tok_start": 2530
+  },
+  {
+   "content_sha256": "c5355841cb387d1487805331d8cd358a1bddda9dfce78592ba59e587475a3e58",
+   "doc_id": "docs-controlflow-071",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 2680,
+   "tok_start": 2638
+  },
+  {
+   "content_sha256": "1665f9f7d09b8d7348c9916284c62192a600fed04785cb8e53bd4c587e0da063",
+   "doc_id": "docs-controlflow-072",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 2751,
+   "tok_start": 2680
+  },
+  {
+   "content_sha256": "bc9c4cb7e4bec46fcc20062ee30343404680a70a99c40cedb9cc0f2dd35f6e96",
+   "doc_id": "docs-controlflow-073",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 2838,
+   "tok_start": 2751
+  },
+  {
+   "content_sha256": "a1ddd198ecac180cd59b98f6a5529cfc4512cdaea98ed896f24572a289c03067",
+   "doc_id": "docs-controlflow-074",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 2915,
+   "tok_start": 2838
+  },
+  {
+   "content_sha256": "df1aef2940e9d28f43418f61dcb94934a8317dde148c57e0e0f29a44e0d8087e",
+   "doc_id": "docs-controlflow-075",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 2953,
+   "tok_start": 2915
+  },
+  {
+   "content_sha256": "711b4ac606d5ff35c0e1c465dbe137cb1beb5b7f4b20eccacb27fd28fa66b42d",
+   "doc_id": "docs-controlflow-076",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 3038,
+   "tok_start": 2953
+  },
+  {
+   "content_sha256": "81496cb97de7189dfd99a007f4a57192b9a4e59da05adece239d1a2762d6e0e6",
+   "doc_id": "docs-controlflow-077",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 3066,
+   "tok_start": 3038
+  },
+  {
+   "content_sha256": "3c00a7eeaa0782aeeb4ffae8591a686ab007a00aff4688baa08acaa7491d046f",
+   "doc_id": "docs-controlflow-079",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 3163,
+   "tok_start": 3066
+  },
+  {
+   "content_sha256": "4eb3a0b52e8bbd06d64a42ccef2f8911f4c92d2016d276f674fc550f77008259",
+   "doc_id": "docs-controlflow-080",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 3234,
+   "tok_start": 3163
+  },
+  {
+   "content_sha256": "1c8c60d2ad571ded60c5bdce2c4adf7ec24df0cfdbf53c3a258870d8233e81a5",
+   "doc_id": "docs-controlflow-081",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 3336,
+   "tok_start": 3234
+  },
+  {
+   "content_sha256": "deeacd7385612da228d17ae30edf74b077f4f9d502b8b11640714b3c42b5d4af",
+   "doc_id": "docs-controlflow-083",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 3433,
+   "tok_start": 3336
+  },
+  {
+   "content_sha256": "aed513618f3b9c2c3368fde383b93a91ac5fec383dc5697ed60b2db30d568fad",
+   "doc_id": "docs-controlflow-085",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 3518,
+   "tok_start": 3433
+  },
+  {
+   "content_sha256": "d1edc006d02a3db568b2ff95786b34ab37db5793338b34b58eb0615a74ac1900",
+   "doc_id": "docs-controlflow-086",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 3610,
+   "tok_start": 3518
+  },
+  {
+   "content_sha256": "7a085b4baffba92edcb68eca633d36e857c1edc3e07976f7fde8fe876f0b4056",
+   "doc_id": "docs-controlflow-087",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 3688,
+   "tok_start": 3610
+  },
+  {
+   "content_sha256": "6f424c1c9b456b49f3a0c41db4f9cdc94cbba202785a2efff2d33cc331135476",
+   "doc_id": "docs-controlflow-088",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 3784,
+   "tok_start": 3688
+  },
+  {
+   "content_sha256": "3b2d232a7f767701b5eb00f171bcd9e5a024f6e572edd54d837842167c5b731d",
+   "doc_id": "docs-controlflow-089",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 3876,
+   "tok_start": 3784
+  },
+  {
+   "content_sha256": "1cdfbb8e95ee26c6b3bac431b2bd112f5f38d143f0481effbed15aeaf1ca65af",
+   "doc_id": "docs-controlflow-090",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 3969,
+   "tok_start": 3876
+  },
+  {
+   "content_sha256": "02bcdfa8dc1aa29ff93d6825f36bdfaa153e230d902d04e77bd10573e0f79f82",
+   "doc_id": "docs-controlflow-093",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 4055,
+   "tok_start": 3969
+  },
+  {
+   "content_sha256": "1c60b2f665728ebdadc055b55107e9396881ff4461c3d40d3bcab318bfd78ff1",
+   "doc_id": "docs-controlflow-094",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 4163,
+   "tok_start": 4055
+  },
+  {
+   "content_sha256": "eeaafa007702382a17c934f3c8920e2f223518714f35e1544c0992b4971cad83",
+   "doc_id": "docs-controlflow-097",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 4282,
+   "tok_start": 4163
+  },
+  {
+   "content_sha256": "11ee4a69bb894090ff3b5dc676fd1c57bbbeb7fe083059c41a3197a1e963fbed",
+   "doc_id": "docs-controlflow-098",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 4364,
+   "tok_start": 4282
+  },
+  {
+   "content_sha256": "2b7ad46f72c41ec0de53d09eb2e117496c3ff881b1f9a6add219966c7307bc2e",
+   "doc_id": "docs-controlflow-100",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 4447,
+   "tok_start": 4364
+  },
+  {
+   "content_sha256": "394ef37b81dbeded4e59554115c38f8d72cf165e13a05d4b26419f9729be6d0d",
+   "doc_id": "docs-controlflow-102",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 4545,
+   "tok_start": 4447
+  },
+  {
+   "content_sha256": "39e60e09fe2b6e49a5b34c94c036f6985062edbe80c3954d14c72c361f8cc6b1",
+   "doc_id": "docs-controlflow-103",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 4631,
+   "tok_start": 4545
+  },
+  {
+   "content_sha256": "18aa3208063e81a95c0760a3e7dc92d2d1d4bb00a94e85589fa7b6956e6722e0",
+   "doc_id": "docs-controlflow-104",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 4756,
+   "tok_start": 4631
+  },
+  {
+   "content_sha256": "d39ff28ff35f07e178f76fe3ef9c6275ed0907f209d33b9ef3e6707164334494",
+   "doc_id": "docs-controlflow-106",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 4833,
+   "tok_start": 4756
+  },
+  {
+   "content_sha256": "a08a398441630b3bb8b1da614a67d842db1536d9e7ef7062b5c29e48d8f0199f",
+   "doc_id": "docs-controlflow-108",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/controlflow.rst",
+   "tok_end": 4909,
+   "tok_start": 4833
+  },
+  {
+   "content_sha256": "689e100deacaf8c30451140354d424642385816329277de453ecdec6a7541332",
+   "doc_id": "docs-datastructures-001",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 5006,
+   "tok_start": 4909
+  },
+  {
+   "content_sha256": "997e6475431fb8925dda0fe3af89fc29d45aff4ce380e175785529e9bd958379",
+   "doc_id": "docs-datastructures-004",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 5109,
+   "tok_start": 5006
+  },
+  {
+   "content_sha256": "5c0679c1ee858964ae4f98adc162648a5095449560259401c02ecb7279cb8b80",
+   "doc_id": "docs-datastructures-005",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 5182,
+   "tok_start": 5109
+  },
+  {
+   "content_sha256": "90c03dbadc16d4e3f7ada5b186acf090af41558940ec4e237e224be426da0ac9",
+   "doc_id": "docs-datastructures-007",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 5258,
+   "tok_start": 5182
+  },
+  {
+   "content_sha256": "fceb36a43cc1aefd9262eb3a2e3ffa6d03c8e0e242a305baa73d7a8cd3b318e7",
+   "doc_id": "docs-datastructures-009",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 5330,
+   "tok_start": 5258
+  },
+  {
+   "content_sha256": "2781f9e92a15f76ab7ffdd19ef031cef2d66bd3627b28ddc6222a060137c2bb7",
+   "doc_id": "docs-datastructures-011",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 5438,
+   "tok_start": 5330
+  },
+  {
+   "content_sha256": "71bbffaee93dd54b131da862b7cc64c90f0eb75b906629ce4556a7b3f440815c",
+   "doc_id": "docs-datastructures-012",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 5540,
+   "tok_start": 5438
+  },
+  {
+   "content_sha256": "f52488e5f4bdecec52ffc56434ca7805ecb6a0961fb17dbc6d2fa6e720994fbb",
+   "doc_id": "docs-datastructures-014",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 5644,
+   "tok_start": 5540
+  },
+  {
+   "content_sha256": "0e6e9b4d34ac877b77c45a1e1c02112f8715073f3dd370de4adca06cd81d78ce",
+   "doc_id": "docs-datastructures-016",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 5757,
+   "tok_start": 5644
+  },
+  {
+   "content_sha256": "5eed418c338969be1a80922de1d81fe99820e81ca6617456ddc76f57c00c0201",
+   "doc_id": "docs-datastructures-019",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 5867,
+   "tok_start": 5757
+  },
+  {
+   "content_sha256": "6d0ed563b165575758b2d33e341c65fdb3d5215cdcaf7f1f824fbc4c5889fef1",
+   "doc_id": "docs-datastructures-022",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 5999,
+   "tok_start": 5867
+  },
+  {
+   "content_sha256": "4183981f4bde3a594fd8f780792b73455dd3e8257c42e65389aabfdac70e7957",
+   "doc_id": "docs-datastructures-023",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 6099,
+   "tok_start": 5999
+  },
+  {
+   "content_sha256": "01429d64089c2b863aaa91d2c0e3f22722e2775be760573f0e7fc5baf01e42c5",
+   "doc_id": "docs-datastructures-025",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 6184,
+   "tok_start": 6099
+  },
+  {
+   "content_sha256": "3ec3ba8f5179edeb4870fb688ae90d35e4f8640ced153adca3af98c0cebc2dba",
+   "doc_id": "docs-datastructures-026",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 6232,
+   "tok_start": 6184
+  },
+  {
+   "content_sha256": "6599ff5c6c0b509c91a6f97620a77496da13a58da769b901dded6a04e21301dc",
+   "doc_id": "docs-datastructures-027",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 6315,
+   "tok_start": 6232
+  },
+  {
+   "content_sha256": "b8a50408d68051eeec5ce01f9bcb25f18db8cf5f0a9e8fb7beb214d49d57e109",
+   "doc_id": "docs-datastructures-029",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 6387,
+   "tok_start": 6315
+  },
+  {
+   "content_sha256": "f449fe7901f7423411d8c1891fde45ba4dc23d94ec5c5e2d918eafbb82b486ed",
+   "doc_id": "docs-datastructures-030",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 6471,
+   "tok_start": 6387
+  },
+  {
+   "content_sha256": "bab99b7542ffb743df1e98bccf18828609a3571f8a27bd6a8d401d56853d01f7",
+   "doc_id": "docs-datastructures-031",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 6614,
+   "tok_start": 6471
+  },
+  {
+   "content_sha256": "c23cee76277fade91d18af26fa1333e9399997008c7a11ff62702518a5c83b1b",
+   "doc_id": "docs-datastructures-032",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 6700,
+   "tok_start": 6614
+  },
+  {
+   "content_sha256": "1eb7df63eccbba47b41ab274a20079c20309042dbc8f262f8f6d82f7210040b9",
+   "doc_id": "docs-datastructures-033",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 6794,
+   "tok_start": 6700
+  },
+  {
+   "content_sha256": "6d05345372084df7b400f84f15779e5395b397729e5e427d1617e5086913444f",
+   "doc_id": "docs-datastructures-034",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 6885,
+   "tok_start": 6794
+  },
+  {
+   "content_sha256": "322625bc6434e5f5f5a4988185a3e2c15d812235f4abe59e9c37eb85380f0aa4",
+   "doc_id": "docs-datastructures-035",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 7010,
+   "tok_start": 6885
+  },
+  {
+   "content_sha256": "146932824ece8c971cee2b63635842437e55d9c0cb0f45d3cbb7bab3ec46cac5",
+   "doc_id": "docs-datastructures-036",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 7100,
+   "tok_start": 7010
+  },
+  {
+   "content_sha256": "163f3252786ad67eba72e3098f20f6bd2387cc1817097c979aff88cad7391ba5",
+   "doc_id": "docs-datastructures-038",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 7174,
+   "tok_start": 7100
+  },
+  {
+   "content_sha256": "9ffda0185e42f762e0639764f82a2a24e9a927c6ce75b11dec92d24481ec3b75",
+   "doc_id": "docs-datastructures-039",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 7286,
+   "tok_start": 7174
+  },
+  {
+   "content_sha256": "1a2a2604476cc6749cfe8c925870d0526572425f48827cd26cd0a54b28c441c9",
+   "doc_id": "docs-datastructures-042",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 7377,
+   "tok_start": 7286
+  },
+  {
+   "content_sha256": "08a968ae7239f972ab1a099eaa85d770622dda58e720ebb62706eae22902e6bd",
+   "doc_id": "docs-datastructures-043",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 7473,
+   "tok_start": 7377
+  },
+  {
+   "content_sha256": "c8ac7775ea6fc2f78c71fec3673c723a8eaf374245b98b656c01d750b007cd4d",
+   "doc_id": "docs-datastructures-044",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 7557,
+   "tok_start": 7473
+  },
+  {
+   "content_sha256": "99a2223729af357b65c69d37cca5c6895784400da513435ecac41261e8b3ac48",
+   "doc_id": "docs-datastructures-048",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 7676,
+   "tok_start": 7557
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "docs",
+ "manifest_hash": "7ed78b3ffad1725535f20cb45b1de45959c2922507d04169ecd6a636107313de",
+ "n_docs": 85,
+ "n_tokens": 7676,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "docs-base-001.bin",
+ "shard_id": "docs-base-001",
+ "split": "train",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

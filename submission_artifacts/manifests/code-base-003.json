@@ -1,0 +1,62 @@
+{
+ "data_sha256": "8a0d6d11e6a31273a40f3741e9e16dc88716f61117e49623eba7f7a87ec63cb2",
+ "docs": [
+  {
+   "content_sha256": "528b1ed73403f396b581ddf508e3f979e290f683e2d4a9de40102cc9b19ab4fe",
+   "doc_id": "code-statistics-006",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/statistics.py",
+   "tok_end": 1349,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "8f81962354ffaff309b0fadf4e5767bb7b27d7c307588a2f8f408ea6424610b3",
+   "doc_id": "code-statistics-010",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/statistics.py",
+   "tok_end": 2302,
+   "tok_start": 1349
+  },
+  {
+   "content_sha256": "f9416faf84aaee9d1742ea770365922c489bc30c5b97fa5f5447e2d1d3fc5d2f",
+   "doc_id": "code-statistics-012",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/statistics.py",
+   "tok_end": 4992,
+   "tok_start": 2302
+  },
+  {
+   "content_sha256": "ec48d1a61a7184cf3f03bcc8b6ff0265177d6d1b82bdf152b6833981a7b65e8b",
+   "doc_id": "code-textwrap-001",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/textwrap.py",
+   "tok_end": 6207,
+   "tok_start": 4992
+  },
+  {
+   "content_sha256": "52d46f9b9872897ae544cf74618ff77dba5c48a6095f016ec93ce4b8c849e280",
+   "doc_id": "code-textwrap-002",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/textwrap.py",
+   "tok_end": 6492,
+   "tok_start": 6207
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "code",
+ "manifest_hash": "e7d80c4e54ce702250a7fd2e584f7b4463f73bf96d15e43fbcedf9568b6a4efa",
+ "n_docs": 5,
+ "n_tokens": 6492,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "code-base-003.bin",
+ "shard_id": "code-base-003",
+ "split": "train",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

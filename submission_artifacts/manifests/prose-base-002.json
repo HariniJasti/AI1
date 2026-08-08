@@ -1,0 +1,530 @@
+{
+ "data_sha256": "973c901259af5ba23aed7acaf0e4bd2769bc8a85c6cb43492b3994960fdd7232",
+ "docs": [
+  {
+   "content_sha256": "05518f3c8088e83ab5f3d8d2613f6e97c3bbde80e6a162f0f9c11a355918d686",
+   "doc_id": "prose-0172",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 1042,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "8111656746839270e48997e33487f92892238800d38716c914fb7bbf6f66ed34",
+   "doc_id": "prose-0173",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 2209,
+   "tok_start": 1042
+  },
+  {
+   "content_sha256": "f61025fa992875a4b917d522d74966c613aca6f58384ff9b86c4de005ec1bc04",
+   "doc_id": "prose-0175",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 3240,
+   "tok_start": 2209
+  },
+  {
+   "content_sha256": "667fb040b26b088e2a69f3cf8c73a5871b03485bd03aa8889a859c7a350d7345",
+   "doc_id": "prose-0176",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 4278,
+   "tok_start": 3240
+  },
+  {
+   "content_sha256": "b308d376618c3a0b6c9115c7bb381d10c6c4d54c91891cbd09e964b778e9c98e",
+   "doc_id": "prose-0179",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 5285,
+   "tok_start": 4278
+  },
+  {
+   "content_sha256": "b0ddd83ad4bbfd66eaac654fd03fe8e744074a183a20a2ed36f9d3e6739f49d2",
+   "doc_id": "prose-0180",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 6313,
+   "tok_start": 5285
+  },
+  {
+   "content_sha256": "b80d0a75d7dda761af98e0b33ef783a6a416923e84ddc76a40fe4d7759c9b09e",
+   "doc_id": "prose-0181",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 7502,
+   "tok_start": 6313
+  },
+  {
+   "content_sha256": "d30cb19959c83db6b638bd585ccffc446b61a9dc70ad82121754922319319c0c",
+   "doc_id": "prose-0182",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 8508,
+   "tok_start": 7502
+  },
+  {
+   "content_sha256": "a08c454b31a00419a6f96da7a72a51c101babdb67cc40a52b4823abe95eca86b",
+   "doc_id": "prose-0183",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 9549,
+   "tok_start": 8508
+  },
+  {
+   "content_sha256": "674176718847527f3cca4c4260c735e9206e27a312124b901ed4147c5b636bb6",
+   "doc_id": "prose-0185",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 10499,
+   "tok_start": 9549
+  },
+  {
+   "content_sha256": "0247875a7b893fe90acc05aecd790634928d6108aeebb9f1d0d35c2b72d5fc73",
+   "doc_id": "prose-0188",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 11565,
+   "tok_start": 10499
+  },
+  {
+   "content_sha256": "1f4af33c18ec44a273ac06940b9b8e819767e2ca9114416a04f02e232f4820d0",
+   "doc_id": "prose-0189",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 12927,
+   "tok_start": 11565
+  },
+  {
+   "content_sha256": "9b06e53697143fa7c4e3d5604dae98d23c797c9b481ccc33d2302086935e4857",
+   "doc_id": "prose-0191",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 13938,
+   "tok_start": 12927
+  },
+  {
+   "content_sha256": "a5e2d4f28db5628e0111e136a6218cd27b5b2df9023517ae578dc2ab21ddc065",
+   "doc_id": "prose-0192",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 14911,
+   "tok_start": 13938
+  },
+  {
+   "content_sha256": "9fb8dd79b9a23eb1665e7ee75d6d2fb1777a955fb41b414df523d142c0fe32e9",
+   "doc_id": "prose-0193",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 15935,
+   "tok_start": 14911
+  },
+  {
+   "content_sha256": "3a457410a5f46d00eb511ec44669777db12cefa6b2dfc99e166f7a5481082ae7",
+   "doc_id": "prose-0194",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 16926,
+   "tok_start": 15935
+  },
+  {
+   "content_sha256": "4f1a9060e103d96d7112a3504c36b4ab1be3fc85fde8d42c472a561c431ca653",
+   "doc_id": "prose-0197",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 17998,
+   "tok_start": 16926
+  },
+  {
+   "content_sha256": "6fe184dbb231e5e6c3d54f09ee8ab63f72248972ac92fcf257039515040a1dc5",
+   "doc_id": "prose-0199",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 18963,
+   "tok_start": 17998
+  },
+  {
+   "content_sha256": "cfe8e9868898d0ce191487a5d5c46162eb8d0dcc50004c8f4408c5a75533657c",
+   "doc_id": "prose-0200",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 19934,
+   "tok_start": 18963
+  },
+  {
+   "content_sha256": "2f7ae72e9171f39585e46ce655cfd441d5baf17552e82150f202f392d16b5dc2",
+   "doc_id": "prose-0201",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 20901,
+   "tok_start": 19934
+  },
+  {
+   "content_sha256": "6368ca45fd76430a36cf552d115baac776bf0d58ffe6d5c5a80f3280feb54924",
+   "doc_id": "prose-0202",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 21901,
+   "tok_start": 20901
+  },
+  {
+   "content_sha256": "3b58eac8ab7ca27c9561df98ec986cd95413a8accb431ddc899c91029448615c",
+   "doc_id": "prose-0203",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 22867,
+   "tok_start": 21901
+  },
+  {
+   "content_sha256": "5862f4a132af626a533261c9069ba0dc1cd562e47685f3d8b75837416a63520c",
+   "doc_id": "prose-0205",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 23928,
+   "tok_start": 22867
+  },
+  {
+   "content_sha256": "abd1f32a37e06af0d93e49c0eb1b3b94caf191d92d0b96bf2da02485bc79367d",
+   "doc_id": "prose-0206",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 24909,
+   "tok_start": 23928
+  },
+  {
+   "content_sha256": "01ee4d872d688ec8468770ec04689493d7528d481cb475bd32637c2f75b2cb23",
+   "doc_id": "prose-0208",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 25924,
+   "tok_start": 24909
+  },
+  {
+   "content_sha256": "881f213e6ca20a9aa33f87cf75155276275f40065b1004a5d598447afb6479b0",
+   "doc_id": "prose-0210",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 27065,
+   "tok_start": 25924
+  },
+  {
+   "content_sha256": "eb5329d335ce44c6e7cabe019b444266ee3bb78aef22db41016edabb329719fc",
+   "doc_id": "prose-0211",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 28307,
+   "tok_start": 27065
+  },
+  {
+   "content_sha256": "c3626a5b9a29a4b94bc29c9e67a7cff3a031f3021aa49c69d4e2a84eba21de1a",
+   "doc_id": "prose-0213",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 29317,
+   "tok_start": 28307
+  },
+  {
+   "content_sha256": "2804ee4081d48dbbf529fe6b685605c8ae0b01477d87507868b2624b6588699d",
+   "doc_id": "prose-0215",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 30293,
+   "tok_start": 29317
+  },
+  {
+   "content_sha256": "4a16f6089038cfd0b913a3b0670b82a6d45ed5440f38b3be5f0fdfd117f1cb14",
+   "doc_id": "prose-0217",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 31340,
+   "tok_start": 30293
+  },
+  {
+   "content_sha256": "3ae8a18f2606cf28543bd79c64113a95dc4873e424c7b7cfeeff9b428722ed2a",
+   "doc_id": "prose-0218",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 32478,
+   "tok_start": 31340
+  },
+  {
+   "content_sha256": "bc0d8fd95a9772461fab802659fe7f245e70300552682455fb30fb0620f6522e",
+   "doc_id": "prose-0219",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 33543,
+   "tok_start": 32478
+  },
+  {
+   "content_sha256": "48666d549aa17dee37fd81d3ff506f8b6a44556f061f4a94de5db546a37cff1f",
+   "doc_id": "prose-0220",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 34551,
+   "tok_start": 33543
+  },
+  {
+   "content_sha256": "0199c159e984f312847ccbc78da94e008cebc79a8c05df682da4c0e25ad649e6",
+   "doc_id": "prose-0222",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 35558,
+   "tok_start": 34551
+  },
+  {
+   "content_sha256": "8a6a0d105a6d8fa3c1425efd811aa542def328393f24f38909602ca47b126769",
+   "doc_id": "prose-0225",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 36630,
+   "tok_start": 35558
+  },
+  {
+   "content_sha256": "8e550043e3be4c2c5a56270eded0297ac2447e5827b48d7850b2d65a6f8c7e0a",
+   "doc_id": "prose-0228",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 37745,
+   "tok_start": 36630
+  },
+  {
+   "content_sha256": "7f71eef87b63a64a00ced5ef778953357ec32649005bea343e225ae6f4712ca4",
+   "doc_id": "prose-0229",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 38799,
+   "tok_start": 37745
+  },
+  {
+   "content_sha256": "953111b22aa64b1b7571323a4a9145ad715f6505658209d566710ce6d2cc4492",
+   "doc_id": "prose-0231",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 39855,
+   "tok_start": 38799
+  },
+  {
+   "content_sha256": "7a4d643eba46db2ce4ecbe3189036b5a2dad136b1b8446f98123538290555592",
+   "doc_id": "prose-0233",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 41313,
+   "tok_start": 39855
+  },
+  {
+   "content_sha256": "a22301d4d5a0fe7c13fed799ae24093581ddca8817ab24bb0894a818ce0fbfbf",
+   "doc_id": "prose-0235",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 42362,
+   "tok_start": 41313
+  },
+  {
+   "content_sha256": "048b86321e9c776a708d39411de29158db487b9089bbdce5fa4c97e552d86eba",
+   "doc_id": "prose-0237",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 43486,
+   "tok_start": 42362
+  },
+  {
+   "content_sha256": "9ffbea1262fb98743202218726d3a3b7112662d8f78022696373df21605660b7",
+   "doc_id": "prose-0239",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 44564,
+   "tok_start": 43486
+  },
+  {
+   "content_sha256": "918b225365c8770517c44e921aed9f224ee1547b0818d9eea05233e9aa01e4e0",
+   "doc_id": "prose-0240",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 45622,
+   "tok_start": 44564
+  },
+  {
+   "content_sha256": "841a676ef52894d60c4497c2297973d3a9a924bb23ca937b6491f22c346fa8dd",
+   "doc_id": "prose-0241",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 46734,
+   "tok_start": 45622
+  },
+  {
+   "content_sha256": "f28fc484b6aaa4f1f37b4a5e48f22266f08d621712b1cd96b00e73c3df38917e",
+   "doc_id": "prose-0242",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 47963,
+   "tok_start": 46734
+  },
+  {
+   "content_sha256": "2f099b9cf20a9cf3530c898a90d2cac72a3babf41167dd52cd41d2da9411016c",
+   "doc_id": "prose-0243",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 49166,
+   "tok_start": 47963
+  },
+  {
+   "content_sha256": "47dd59f42d3926b258222ea83c3c24054d371d5ea0a9b902ff8d7ac7f303afde",
+   "doc_id": "prose-0244",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 50240,
+   "tok_start": 49166
+  },
+  {
+   "content_sha256": "c270ff07fb4f4ead866beb6680dd8b4d89a7a67bff2dd10954a0e68737beb022",
+   "doc_id": "prose-0246",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 51278,
+   "tok_start": 50240
+  },
+  {
+   "content_sha256": "48a43fdfe3a56b34f0a5a72750c5e99ac10c413fdc95d254acaf54332b5ea8fd",
+   "doc_id": "prose-0248",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 52419,
+   "tok_start": 51278
+  },
+  {
+   "content_sha256": "51a83b6ad9871bc1dcaf9c7028408235936bcf3e6b309c2969d5334f4cad7e98",
+   "doc_id": "prose-0249",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 53395,
+   "tok_start": 52419
+  },
+  {
+   "content_sha256": "6bf60f60595abcb8d7ec5a8d73d7b30b085bbd8e7eb3e4bfb0b8d7f4b0badaf5",
+   "doc_id": "prose-0251",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 54378,
+   "tok_start": 53395
+  },
+  {
+   "content_sha256": "a16197926516c0bd32027beb732b13acbe1b1834171e62e79004ba18e0a0a64a",
+   "doc_id": "prose-0252",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 55389,
+   "tok_start": 54378
+  },
+  {
+   "content_sha256": "bf35773368a5521b2f36ad4b41519d43eabc03a76fd7040458cfda6a6dbc3d1d",
+   "doc_id": "prose-0253",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 56358,
+   "tok_start": 55389
+  },
+  {
+   "content_sha256": "b54fd2827187a558947a00a7e9e85c86559d78cf3cf9f81d020682d2f00a975c",
+   "doc_id": "prose-0255",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 57395,
+   "tok_start": 56358
+  },
+  {
+   "content_sha256": "af8f7ded27daa977c1926cb9c45720822f4afcaa96d61fcd659c1c3bd2d5f385",
+   "doc_id": "prose-0256",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 58452,
+   "tok_start": 57395
+  },
+  {
+   "content_sha256": "fadbdb02d44915d34337cc4b52b2388f014e0a6aab00b77a73a281ba5d0ea117",
+   "doc_id": "prose-0258",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 59422,
+   "tok_start": 58452
+  },
+  {
+   "content_sha256": "0a709dada0658f4c044d6a5043918f4f215272c17ef875c52b94ceff418a2701",
+   "doc_id": "prose-0259",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "tinyshakespeare",
+   "tok_end": 60498,
+   "tok_start": 59422
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "prose",
+ "manifest_hash": "54174b78cf12f4b9f5e73acd3c6ac104cfca820e8fbe5218b46809a205059e77",
+ "n_docs": 57,
+ "n_tokens": 60498,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "prose-base-002.bin",
+ "shard_id": "prose-base-002",
+ "split": "train",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

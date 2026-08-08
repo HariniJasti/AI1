@@ -1,0 +1,80 @@
+{
+ "branch": "exp-instruct",
+ "consumption_records": 8,
+ "end_step": 48,
+ "final_loss": 7.23881292,
+ "learning_records": 8,
+ "loss_tokens_seen": 87260,
+ "perf_steps": [
+  {
+   "loss_tokens": 1675,
+   "real_tokens": 1728,
+   "slots": 2048,
+   "step": 40,
+   "utilization": 0.84375,
+   "wall_s": 0.39068660099974295
+  },
+  {
+   "loss_tokens": 1655,
+   "real_tokens": 1698,
+   "slots": 2048,
+   "step": 41,
+   "utilization": 0.8291015625,
+   "wall_s": 0.3096749699998327
+  },
+  {
+   "loss_tokens": 1442,
+   "real_tokens": 1501,
+   "slots": 2048,
+   "step": 42,
+   "utilization": 0.73291015625,
+   "wall_s": 0.27548995999995896
+  },
+  {
+   "loss_tokens": 1702,
+   "real_tokens": 1740,
+   "slots": 2048,
+   "step": 43,
+   "utilization": 0.849609375,
+   "wall_s": 0.2586351259997173
+  },
+  {
+   "loss_tokens": 1820,
+   "real_tokens": 1847,
+   "slots": 2048,
+   "step": 44,
+   "utilization": 0.90185546875,
+   "wall_s": 0.31200956300017424
+  },
+  {
+   "loss_tokens": 1693,
+   "real_tokens": 1753,
+   "slots": 2048,
+   "step": 45,
+   "utilization": 0.85595703125,
+   "wall_s": 0.2827994590002163
+  },
+  {
+   "loss_tokens": 1773,
+   "real_tokens": 1811,
+   "slots": 2048,
+   "step": 46,
+   "utilization": 0.88427734375,
+   "wall_s": 0.2996076559998073
+  },
+  {
+   "loss_tokens": 1584,
+   "real_tokens": 1707,
+   "slots": 2048,
+   "step": 47,
+   "utilization": 0.83349609375,
+   "wall_s": 0.3007087380001394
+  }
+ ],
+ "recovery": {},
+ "result_hash": "b6664ff71f649ae0f1b25b167b0541bff747b127e917e50888e8d8262faec2aa",
+ "run_id": "run-c",
+ "start_step": 40,
+ "steps_executed": 8,
+ "tokens_seen": 88892
+}

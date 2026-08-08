@@ -1,0 +1,44 @@
+{
+ "data_sha256": "f95f12f2bbc0a966abc95016d2e45c24b8f30237c4ec90e3b143f85c1c0d42f8",
+ "docs": [
+  {
+   "content_sha256": "343c85556bd25ea332562d67d338ca6d5615e160af219bd23d3e06884d3fa610",
+   "doc_id": "code-dataclasses-006",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 867,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "a63ce434d22361eb14a7b35905666d5948330eeca8d67d057f496d008f467e28",
+   "doc_id": "code-statistics-002",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/statistics.py",
+   "tok_end": 1922,
+   "tok_start": 867
+  },
+  {
+   "content_sha256": "243ee563822a890f28354990522f1e9f1c927fe3a95e15da252bf13ace463c02",
+   "doc_id": "code-textwrap-000",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/textwrap.py",
+   "tok_end": 6931,
+   "tok_start": 1922
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "code",
+ "manifest_hash": "1cf0f4efe82a8bb7a5b27018ac4043c808aff16944ad80188fe2aea7ecca6eb3",
+ "n_docs": 3,
+ "n_tokens": 6931,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "code-eval-000.bin",
+ "shard_id": "code-eval-000",
+ "split": "eval",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

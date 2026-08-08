@@ -1,0 +1,1374 @@
+{
+ "artifacts": [
+  {
+   "bytes": 1863,
+   "path": "checkpoints/ckpt_exp-instruct_step000047.json",
+   "sha256": "2d486c2f347b2d041e396bdb5c88bce25c31ac915204ccbf3cea21dcc6b5cb59"
+  },
+  {
+   "bytes": 16200256,
+   "path": "checkpoints/ckpt_exp-instruct_step000047.pt",
+   "sha256": "46d02012c29edb0c42fe5ca0455d2b3df84f8c2c9b9aedc10cbad30009c34473"
+  },
+  {
+   "bytes": 1792,
+   "path": "checkpoints/ckpt_main_step000019.json",
+   "sha256": "c1209ee2d635aedaf655a86c8e7c52393f3056b608965710f652779ddeb7b234"
+  },
+  {
+   "bytes": 16198984,
+   "path": "checkpoints/ckpt_main_step000019.pt",
+   "sha256": "056aaca70807a699c222f941d1e9825809cdeed1e359eefacbb1040f009048b3"
+  },
+  {
+   "bytes": 1816,
+   "path": "checkpoints/ckpt_main_step000039.json",
+   "sha256": "a701570768059711af55d9d827478986d6ffe5796a7742d3dc4ff0a0f1d6b931"
+  },
+  {
+   "bytes": 16198984,
+   "path": "checkpoints/ckpt_main_step000039.pt",
+   "sha256": "847dbf4f855f6d7e4413bdc12776009b8ddf9a69f3171b99ba70f5f288cbb72d"
+  },
+  {
+   "bytes": 1813,
+   "path": "checkpoints/ckpt_main_step000059.json",
+   "sha256": "9c2bc2de436c09b7699fba5c6e3ffa8a382de5db184b2d6d79e4854cc4a2e913"
+  },
+  {
+   "bytes": 16198984,
+   "path": "checkpoints/ckpt_main_step000059.pt",
+   "sha256": "f0f6684815a0605fe8f71b638ecb064bac9179a17502fd50c18b80b8b3e695c5"
+  },
+  {
+   "bytes": 1816,
+   "path": "checkpoints/ckpt_main_step000079.json",
+   "sha256": "d99f8afa252c31a584c9ef320caa2cb37b4876a1716a6c73e52f1f7dcf2d489d"
+  },
+  {
+   "bytes": 16198984,
+   "path": "checkpoints/ckpt_main_step000079.pt",
+   "sha256": "314bfb331075790fb57fd3dd12b7b252f84279f55b87d9c41b41504dcfb7b9b8"
+  },
+  {
+   "bytes": 1820,
+   "path": "checkpoints/ckpt_main_step000099.json",
+   "sha256": "a5a213621c510e45c6a5020a104f2838fa2ab17c072f2b0933da815697a418a7"
+  },
+  {
+   "bytes": 16198984,
+   "path": "checkpoints/ckpt_main_step000099.pt",
+   "sha256": "638412a7c063d301d244a465b5085473784863f0418a109b0da4767ff442b421"
+  },
+  {
+   "bytes": 1461,
+   "path": "checkpoints/ckpt_main_step000119.json",
+   "sha256": "1511bc92f797fb178163a3d87f0f4fe0476fe979a489ec8ce773d22b85710a1f"
+  },
+  {
+   "bytes": 16198984,
+   "path": "checkpoints/ckpt_main_step000119.pt",
+   "sha256": "7623332803897337bb3af29d7ffca2b8b9c137ac3b59a900f53a89321d4a503f"
+  },
+  {
+   "bytes": 176,
+   "path": "crash_marker.json",
+   "sha256": "5c543357a85177ac11ba3a276d321da740ffd6cb04d758c7df053a8e4b9dcd0e"
+  },
+  {
+   "bytes": 49152,
+   "path": "events.jsonl",
+   "sha256": "be7a64749c8dc68b8a358c8529fb98bfdaa1f0c7f52fde4975208f75dd5eeb38"
+  },
+  {
+   "bytes": 4258,
+   "path": "firewall_report.json",
+   "sha256": "85a7c6ebe51dc4176622d5388625a0a2192f1f249bd03d6af8a4882e839a9187"
+  },
+  {
+   "bytes": 464,
+   "path": "fork_report.json",
+   "sha256": "21b03bb220e0ca9edc7c3ea129fb2e9f5c8d136899da4f45877a5989416dcb82"
+  },
+  {
+   "bytes": 365933,
+   "path": "ledgers/consumption.jsonl",
+   "sha256": "a839e1924f3b28a367c1b35e5040c08dff80ee09bf099383ccee26a14d5fd1ae"
+  },
+  {
+   "bytes": 24689,
+   "path": "ledgers/consumption_exp-instruct.jsonl",
+   "sha256": "a894dd3b0da922937f483bb83aa95c301f844fc4add965b8167cca7fcdfdd8b2"
+  },
+  {
+   "bytes": 139461,
+   "path": "ledgers/learning.jsonl",
+   "sha256": "05e554de431984f18033833e43e1982106f9fc1ba6a16b61233adb77f659d998"
+  },
+  {
+   "bytes": 9527,
+   "path": "ledgers/learning_exp-instruct.jsonl",
+   "sha256": "b59f5f71b0d11428f55177b84982aa06ba6fe725cc52d507dea7a72abbfec0cd"
+  },
+  {
+   "bytes": 19842,
+   "path": "ledgers/opus_decisions.jsonl",
+   "sha256": "49f369be72fcd9709c94a5c8ed350a9827201e8fae5a8cc1f015ba58d6393c42"
+  },
+  {
+   "bytes": 1176,
+   "path": "ledgers/opus_stage_resolutions.json",
+   "sha256": "46f9975ed2d7e7cace84782924dc125dd5e78b2c27bc593ae0aa5765d7eac743"
+  },
+  {
+   "bytes": 37249,
+   "path": "ledgers/orphaned_consumption_main.jsonl",
+   "sha256": "683dcdbee584f6e1bc31d5186d6f6992a0242ce57b74f7543667104d4ef58c9c"
+  },
+  {
+   "bytes": 12945,
+   "path": "ledgers/orphaned_learning_main.jsonl",
+   "sha256": "bf3d17959bdc524a2dee4c4c2d0dcf6e4c14e3c538ccb6e8d58203825dc35c65"
+  },
+  {
+   "bytes": 2379,
+   "path": "manifests/code-base-000.json",
+   "sha256": "a2b525dec7c44fb316bbb198dd09241e8b2faf2207751272e6528ee954962ed3"
+  },
+  {
+   "bytes": 2405,
+   "path": "manifests/code-base-001.json",
+   "sha256": "522c428919944296d8eb8e974e7e58b57007d5f0884d6ae958e6b51e130a38c0"
+  },
+  {
+   "bytes": 2359,
+   "path": "manifests/code-base-002.json",
+   "sha256": "71c9ccb6f352e891897c0d68bff09897f1b3b03825ad3bc1ac8fb76a36dfa22c"
+  },
+  {
+   "bytes": 1849,
+   "path": "manifests/code-base-003.json",
+   "sha256": "757a178ebce185390ca050a5ea3dfdbcf6f3f6b272fffbc3b1888e651181a8e1"
+  },
+  {
+   "bytes": 2644,
+   "path": "manifests/code-cand-000.json",
+   "sha256": "7fb8862ea2f11396a9b64cd9bcb569c4b9e328fa2adf33627a13ba08a9067d1c"
+  },
+  {
+   "bytes": 2636,
+   "path": "manifests/code-cand-001.json",
+   "sha256": "e2865a1be6a07bd21976bddc46067ce7ee014345be75cb967b3d4824f30b4e94"
+  },
+  {
+   "bytes": 1438,
+   "path": "manifests/code-cand-contaminated.json",
+   "sha256": "9e7c87cc4251b86a6a700ee9eab01ade96a6d3e91a8446fa920d21113d67f60b"
+  },
+  {
+   "bytes": 2124,
+   "path": "manifests/code-cand-stale-tokenizer.json",
+   "sha256": "ac132bbfb4b32e67c2784a49466f7e306b56a03004705b44897f3fe863ff7df2"
+  },
+  {
+   "bytes": 1314,
+   "path": "manifests/code-eval-000.json",
+   "sha256": "dba7cc9ebea148dd308c73efafd7ab31a1d75beb0562b6fe13e7911f44cd53c4"
+  },
+  {
+   "bytes": 1044,
+   "path": "manifests/code-val-000.json",
+   "sha256": "682b125df46e19adeb71bba951ffc3673936d5f911f19e5378fabebe4493f2a8"
+  },
+  {
+   "bytes": 23862,
+   "path": "manifests/docs-base-000.json",
+   "sha256": "8e6ad451ecd1c98648799dcbd0019a9651d6e3b480c17767290b2a20351db4db"
+  },
+  {
+   "bytes": 24550,
+   "path": "manifests/docs-base-001.json",
+   "sha256": "1dddca9e1500c3164fc992e251e7b214eb2238052742fd25f63ab497c709663f"
+  },
+  {
+   "bytes": 24144,
+   "path": "manifests/docs-base-002.json",
+   "sha256": "ff5c3b19a0548d2a5a097c14fc3720148f443823b2013ad15f2d3a6b7a02fa5f"
+  },
+  {
+   "bytes": 23892,
+   "path": "manifests/docs-base-003.json",
+   "sha256": "d07979c0f4af0d4659d679934623936b56459666343d56cb132e3351933424f0"
+  },
+  {
+   "bytes": 5130,
+   "path": "manifests/docs-cand-000.json",
+   "sha256": "34a3cb5edd8bee579c5afe868eee680e671e8d3930c4a892dab1cc6b8b0d5463"
+  },
+  {
+   "bytes": 5212,
+   "path": "manifests/docs-cand-001.json",
+   "sha256": "75feec77084e3a0b9748ebad6cd238063448beb03c19132c2d2f14f95097f95d"
+  },
+  {
+   "bytes": 5290,
+   "path": "manifests/docs-cand-002.json",
+   "sha256": "e6c4a8b6379cc4755304092e71857cbdc1066cc7bc5f3305902255252f9bb889"
+  },
+  {
+   "bytes": 5292,
+   "path": "manifests/docs-cand-003.json",
+   "sha256": "086f5153b74ad2f1ea45803e329dacd76b8cce76f2e35de2a4db064f5f73c2aa"
+  },
+  {
+   "bytes": 5124,
+   "path": "manifests/docs-cand-004.json",
+   "sha256": "bf2598560e15bc1b716b59a0c2d6bd8c243a00e6156eec4175a766caa43cedeb"
+  },
+  {
+   "bytes": 5284,
+   "path": "manifests/docs-cand-005.json",
+   "sha256": "fce139ae4094db7b1959ceacd8908924d9b7f8dd2508714e7ac3461c3f4b8a7b"
+  },
+  {
+   "bytes": 5218,
+   "path": "manifests/docs-cand-006.json",
+   "sha256": "7f16327976859a53c82ba63cf41afc86ce11c670347376511e48961212150c28"
+  },
+  {
+   "bytes": 3482,
+   "path": "manifests/docs-cand-007.json",
+   "sha256": "c2857c74b398eb35a2ff88035888546deb2621932c0e850681489934ed9308b3"
+  },
+  {
+   "bytes": 10211,
+   "path": "manifests/docs-eval-000.json",
+   "sha256": "308ea419cd1ee81713297c83b4b84eda894ddce61666edaf577e2d59b05844b1"
+  },
+  {
+   "bytes": 9381,
+   "path": "manifests/docs-val-000.json",
+   "sha256": "dd4d806a492b2027bc3b51667b9c8bfdf67e3285486bb8d6e36b8a6f23c473ed"
+  },
+  {
+   "bytes": 85395,
+   "path": "manifests/instruct-base-000.json",
+   "sha256": "7907aad68e8074c661f7affbee0364881a4166beafc78e6fef41f093837c0ee8"
+  },
+  {
+   "bytes": 85391,
+   "path": "manifests/instruct-base-001.json",
+   "sha256": "8307885cc3e51ce553b78fa32b1ecbbda60bf35254be9886142c7bdc7a386c4a"
+  },
+  {
+   "bytes": 85377,
+   "path": "manifests/instruct-base-002.json",
+   "sha256": "25bbc085d70fcf70685abbc6b3bf363820dfcd5dde9c13d9e0fef0041da49985"
+  },
+  {
+   "bytes": 85420,
+   "path": "manifests/instruct-base-003.json",
+   "sha256": "57014c4621eff7de5eb3c8edb503d1bc8c43a4e91982fe26856f943ad064f593"
+  },
+  {
+   "bytes": 14531,
+   "path": "manifests/instruct-cand-000.json",
+   "sha256": "5f2100547c585e87af008c40fcb0d4c3c91dc9eb9149c4b56fc76671888abb61"
+  },
+  {
+   "bytes": 14540,
+   "path": "manifests/instruct-cand-001.json",
+   "sha256": "a5fb10ea339561c3ac50411e77f7103f7ea3f520ac6fc878d4dbb2524936ade5"
+  },
+  {
+   "bytes": 14531,
+   "path": "manifests/instruct-cand-002.json",
+   "sha256": "903bb8f4d039c868d3f4a3c7d24f97e069e8702a75062adcc892221908b9890c"
+  },
+  {
+   "bytes": 14528,
+   "path": "manifests/instruct-cand-003.json",
+   "sha256": "13104bedeeb64305c73ef35a3d86d1877afb05122add32059e78cd7e320f4a7e"
+  },
+  {
+   "bytes": 14529,
+   "path": "manifests/instruct-cand-004.json",
+   "sha256": "3c39101866b5ff5aef2a0177e46a93cd9372739e8e3109483ff4c6997c64059b"
+  },
+  {
+   "bytes": 14532,
+   "path": "manifests/instruct-cand-005.json",
+   "sha256": "d2bd418615ce47ab4ea681473e74653db5bd0242f3f556628cb3fe732553d006"
+  },
+  {
+   "bytes": 14544,
+   "path": "manifests/instruct-cand-006.json",
+   "sha256": "3534a133bd4d84b411f644d5f67ebfa9a23066794a5f60ad36b7032d60844d8e"
+  },
+  {
+   "bytes": 12745,
+   "path": "manifests/instruct-cand-007.json",
+   "sha256": "50b32ae27d35b73845bad655cc992014055857732713c6cb4f458a14d611973e"
+  },
+  {
+   "bytes": 32221,
+   "path": "manifests/instruct-eval-000.json",
+   "sha256": "ab45acd864bf54213ff285bd00ef6b70bd39aced72c063343a06c50fd3e742e4"
+  },
+  {
+   "bytes": 29875,
+   "path": "manifests/instruct-val-000.json",
+   "sha256": "af26bd872b71ca4aac49fb736697340357325dc2ac2134ca1354467ddb49d50d"
+  },
+  {
+   "bytes": 16219,
+   "path": "manifests/manifest_index.json",
+   "sha256": "2f8831268de80f7164e750339fea240c27eff2eb2709cf450919909c7aed40c6"
+  },
+  {
+   "bytes": 7734,
+   "path": "manifests/mixture_plan.json",
+   "sha256": "79948e15ea5178abae4906b1c20bf5df80f16310cc1459da23517584bd8317e4"
+  },
+  {
+   "bytes": 7875,
+   "path": "manifests/packing_plan_code.json",
+   "sha256": "61699b9b632e45d6bb3a4163452ba02bc64c2fe366a6e4f5aa6bec176a22180e"
+  },
+  {
+   "bytes": 9949,
+   "path": "manifests/packing_plan_docs.json",
+   "sha256": "1515437cdf010eab87e1e053c9ffcb3474329d97c15c97749fbe39e2ce327f77"
+  },
+  {
+   "bytes": 34963,
+   "path": "manifests/packing_plan_instruct.json",
+   "sha256": "586e2745a98eda7238a7e10fb0194ab8a92b3677241f9b615917b203b5dadc15"
+  },
+  {
+   "bytes": 32381,
+   "path": "manifests/packing_plan_prose.json",
+   "sha256": "fd184e21191eca1ae3d17fc50b39ef92e8b28db8be570bbb494c7999a40749bd"
+  },
+  {
+   "bytes": 14862,
+   "path": "manifests/prose-base-000.json",
+   "sha256": "f7949c4efd798ab6e9b72090938612350b5bcbedd01d9b341affee2caadc3f97"
+  },
+  {
+   "bytes": 14864,
+   "path": "manifests/prose-base-001.json",
+   "sha256": "79b6e3ef11ca99d1f83af2c74b6ea8168a9dab8a8ace4092fddf1ce892e24043"
+  },
+  {
+   "bytes": 14862,
+   "path": "manifests/prose-base-002.json",
+   "sha256": "6e6bdd82be155f220c117aa14a13aabf289e1ef0e5e3655d93461b8f316aae37"
+  },
+  {
+   "bytes": 14612,
+   "path": "manifests/prose-base-003.json",
+   "sha256": "d48eeb0f093ee5750424a72952674a84dc936759f0729a17f454dbc4e63c3c76"
+  },
+  {
+   "bytes": 2765,
+   "path": "manifests/prose-cand-000.json",
+   "sha256": "ae694e97e26ef1d4a9752823bf935159b673c226cd6447cdc067a5dc9d310a11"
+  },
+  {
+   "bytes": 2765,
+   "path": "manifests/prose-cand-001.json",
+   "sha256": "f60f998ee54aea25e1863b4492732ed1682eff7effcf5f4f9375a0f52b1c0be3"
+  },
+  {
+   "bytes": 2765,
+   "path": "manifests/prose-cand-002.json",
+   "sha256": "55012f643c383e55390fe453b192abeb0f7082785e66b61ab40df25be2d68734"
+  },
+  {
+   "bytes": 2765,
+   "path": "manifests/prose-cand-003.json",
+   "sha256": "c85332b187238a1af7e7d13ef028dc373a9a844c4a7de5862c21a2ea527b99c9"
+  },
+  {
+   "bytes": 2765,
+   "path": "manifests/prose-cand-004.json",
+   "sha256": "6afd7ad88cdbda89d99bcf2aaf958879d3181ed9f380fe0c23a72be7811bc551"
+  },
+  {
+   "bytes": 2765,
+   "path": "manifests/prose-cand-005.json",
+   "sha256": "2223a047acbf6089f9db181b8e0ddb3673531af176fac6d6edeb4e73e9d0e2df"
+  },
+  {
+   "bytes": 2765,
+   "path": "manifests/prose-cand-006.json",
+   "sha256": "b68b3315fa9056abdc288edbe47ed9e59f4ca1141d033f475d8aa6423c48158f"
+  },
+  {
+   "bytes": 2015,
+   "path": "manifests/prose-cand-007.json",
+   "sha256": "7f34f8b07b4e38f832fae48eeb2b8e1c32ec753957d5d318afa509e4606b2b93"
+  },
+  {
+   "bytes": 6293,
+   "path": "manifests/prose-eval-000.json",
+   "sha256": "5bfab6b6f2c793845d4c1ef406e3fbea46030bdbf42b7e0ac2ddfb9bfbd86b8c"
+  },
+  {
+   "bytes": 6038,
+   "path": "manifests/prose-val-000.json",
+   "sha256": "3020305b5e9d81d5b772cd89996b64b3ac8ac6395c76ffafd1ffecc5126f3770"
+  },
+  {
+   "bytes": 1442,
+   "path": "packing_report.json",
+   "sha256": "fa89e03aebcd604bdbe15f9ba5dbdbb75046584e2c2f76274d37f6ff56e34bac"
+  },
+  {
+   "bytes": 5445,
+   "path": "performance.json",
+   "sha256": "a001d3451c88fe50586f40a758840ea7cb47186c6cd840d4b791ca1253daf2d5"
+  },
+  {
+   "bytes": 2630,
+   "path": "prepare_summary.json",
+   "sha256": "e45cc120080064faf1624e24bdd3fe26cd3bf93c75b713d3a46bd7df0aa0e01b"
+  },
+  {
+   "bytes": 9029,
+   "path": "replay_report_main.json",
+   "sha256": "1852c18ec3fa48a8fa27155b8dec7bc57672c15b6e6f1762676cdd25d9bb1751"
+  },
+  {
+   "bytes": 31557,
+   "path": "run.log",
+   "sha256": "fc05e1fc168c50820707debb6cbe3667126d5311bbe14ea4aa7d766a07f749ec"
+  },
+  {
+   "bytes": 2004,
+   "path": "run_config.json",
+   "sha256": "12a32bb056c90721a61cb01a4190b5b45712220961a57a6d59f008ccfc40804d"
+  },
+  {
+   "bytes": 2630,
+   "path": "segment_prepare.json",
+   "sha256": "e45cc120080064faf1624e24bdd3fe26cd3bf93c75b713d3a46bd7df0aa0e01b"
+  },
+  {
+   "bytes": 9029,
+   "path": "segment_replay.json",
+   "sha256": "1852c18ec3fa48a8fa27155b8dec7bc57672c15b6e6f1762676cdd25d9bb1751"
+  },
+  {
+   "bytes": 10424,
+   "path": "segment_run-b.json",
+   "sha256": "83c3519681960d2dee160a5daa2e89c99e8951efc1ef0299e6db049736decc4b"
+  },
+  {
+   "bytes": 1591,
+   "path": "segment_run-c.json",
+   "sha256": "8d23bc870849a3d946725c051e5428fe94ebed936cc482e0a228264b4f5ba5c7"
+  }
+ ],
+ "checks": [
+  {
+   "detail": "tokenizer.json re-hashes to 8f804608b5987830, matching the manifest index; trained on the train split only; 1 shard(s) carry a different tokenizer hash and every one was rejected by OPUS and kept out of the admitted set",
+   "evidence": [
+    "work/tokenizer.json",
+    "manifests/manifest_index.json",
+    "ledgers/opus_decisions.jsonl"
+   ],
+   "id": "tokenizer_integrity",
+   "requirement": "Tokenizer integrity",
+   "result": "PASS",
+   "values": {
+    "admitted_with_other_tokenizer": [],
+    "declared_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+    "recomputed_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+    "shards_with_other_tokenizer": [
+     "code-cand-stale-tokenizer"
+    ],
+    "stale_tokenizer_decisions": [
+     {
+      "candidate": "code-cand-stale-tokenizer",
+      "decision": "reject"
+     }
+    ],
+    "tokenizer_train_manifest": {
+     "doc_set_hash": "cece4afdd70111482c656db6339abb3d40415ff3dfd4c5e2fe433f98d041574b",
+     "holdout_excluded": true,
+     "n_chars": 1963548,
+     "n_docs": 2565,
+     "splits_used": [
+      "train"
+     ]
+    }
+   }
+  },
+  {
+   "detail": "52/52 shards re-hashed byte for byte against their manifests; document spans tile every shard exactly; all files sealed 0444; manifest index hash recomputes to a53b83e662f32352",
+   "evidence": [
+    "manifests/",
+    "work/shards/"
+   ],
+   "id": "shard_manifest_integrity",
+   "requirement": "Shards, manifests and sealing",
+   "result": "PASS",
+   "values": {
+    "deep_rehashed": 52,
+    "failures": [],
+    "index_hash_declared": "a53b83e662f32352f37722cb7060a1419c260e09a2db981e7d0f5b9b789bebb6",
+    "index_hash_recomputed": "a53b83e662f32352f37722cb7060a1419c260e09a2db981e7d0f5b9b789bebb6",
+    "n_shards": 52,
+    "n_tokens": 734075
+   }
+  },
+  {
+   "detail": "8/8 held-out shards refused structurally; the runtime assertion raised on a deliberate probe; 3 planted contaminant document(s) detected by content hash and 0 admitted; 128 consumption records contain 0 held-out shards and 0 held-out document hashes",
+   "evidence": [
+    "firewall_report.json",
+    "ledgers/consumption*.jsonl"
+   ],
+   "id": "evaluation_firewall",
+   "requirement": "Evaluation firewall",
+   "result": "PASS",
+   "values": {
+    "consumption_records_scanned": 128,
+    "contaminated_shards_admitted": [],
+    "detected_contaminants": [
+     "candidate-contaminated-00",
+     "candidate-contaminated-01",
+     "candidate-contaminated-02"
+    ],
+    "holdout_content_hashes": 356,
+    "holdout_shards": [
+     "code-eval-000",
+     "code-val-000",
+     "docs-eval-000",
+     "docs-val-000",
+     "instruct-eval-000",
+     "instruct-val-000",
+     "prose-eval-000",
+     "prose-val-000"
+    ],
+    "offending_documents": [],
+    "offending_records": [],
+    "planted_contaminants": [
+     "candidate-contaminated-00",
+     "candidate-contaminated-01",
+     "candidate-contaminated-02"
+    ],
+    "runtime_probe": {
+     "attempted": 1,
+     "error": "firewall_probe: held-out shard 'code-eval-000' reached a loss-bearing batch",
+     "raised": true,
+     "shard_id": "code-eval-000"
+    },
+    "structural_probe": {
+     "attempted": 8,
+     "blocked": 8,
+     "survivors": []
+    }
+   }
+  },
+  {
+   "detail": "20 batches re-materialised from sealed shards: 160 sequences, 239 segments, 35177 real tokens. Attention is block-diagonal and causal, position ids restart at every segment, loss masks exclude padding, prompt prefixes and segment-initial tokens. Recomputed batch hashes and token counts equal the ledger; 3 distinct packing policies in use",
+   "evidence": [
+    "packing_report.json",
+    "manifests/packing_plan_*.json",
+    "ledgers/consumption.jsonl"
+   ],
+   "id": "packing_correctness",
+   "requirement": "Packing, masks and batch correctness",
+   "result": "PASS",
+   "values": {
+    "checked": {
+     "batches": 20,
+     "segments": 239,
+     "sequences": 160,
+     "tokens": 35177
+    },
+    "plan_hash_mismatches": [],
+    "policies": {
+     "code": "concat_split",
+     "docs": "bin_pack",
+     "instruct": "single_pad",
+     "prose": "concat_split"
+    },
+    "problems": [],
+    "sampled_steps": [
+     0,
+     7,
+     14,
+     21,
+     24,
+     28,
+     35,
+     40,
+     42,
+     49,
+     56,
+     63,
+     70,
+     71,
+     77,
+     84,
+     91,
+     98,
+     105,
+     119
+    ]
+   }
+  },
+  {
+   "detail": "realised lane shares equal the apportioned plan exactly in all 3 stages; every lane stayed at or above its protected floor; 1 floor override(s) recorded, each resolving to the floor value",
+   "evidence": [
+    "manifests/mixture_plan.json",
+    "ledgers/consumption.jsonl",
+    "ledgers/opus_stage_resolutions.json"
+   ],
+   "id": "mixture_compliance",
+   "requirement": "Mixture schedule and protected floors",
+   "result": "PASS",
+   "values": {
+    "n_floor_overrides": 1,
+    "problems": [],
+    "stages": [
+     {
+      "actual": {
+       "code": 0.2,
+       "docs": 0.25,
+       "instruct": 0.05,
+       "prose": 0.5
+      },
+      "floors": {
+       "code": 0.1,
+       "docs": 0.1,
+       "instruct": 0.05,
+       "prose": 0.15
+      },
+      "overrides": [],
+      "planned": {
+       "code": 0.2,
+       "docs": 0.25,
+       "instruct": 0.05,
+       "prose": 0.5
+      },
+      "requested": {
+       "code": 0.2,
+       "docs": 0.25,
+       "instruct": 0.05,
+       "prose": 0.5
+      },
+      "resolved": {
+       "code": 0.2,
+       "docs": 0.25,
+       "instruct": 0.05,
+       "prose": 0.5
+      },
+      "sequences": {
+       "code": 64,
+       "docs": 80,
+       "instruct": 16,
+       "prose": 160
+      },
+      "stage": "foundation",
+      "steps": [
+       0,
+       40
+      ]
+     },
+     {
+      "actual": {
+       "code": 0.35,
+       "docs": 0.25,
+       "instruct": 0.15,
+       "prose": 0.25
+      },
+      "floors": {
+       "code": 0.1,
+       "docs": 0.1,
+       "instruct": 0.05,
+       "prose": 0.15
+      },
+      "overrides": [],
+      "planned": {
+       "code": 0.35,
+       "docs": 0.25,
+       "instruct": 0.15,
+       "prose": 0.25
+      },
+      "requested": {
+       "code": 0.35,
+       "docs": 0.25,
+       "instruct": 0.15,
+       "prose": 0.25
+      },
+      "resolved": {
+       "code": 0.35,
+       "docs": 0.25,
+       "instruct": 0.15,
+       "prose": 0.25
+      },
+      "sequences": {
+       "code": 112,
+       "docs": 80,
+       "instruct": 48,
+       "prose": 80
+      },
+      "stage": "technical",
+      "steps": [
+       40,
+       80
+      ]
+     },
+     {
+      "actual": {
+       "code": 0.275,
+       "docs": 0.175,
+       "instruct": 0.4,
+       "prose": 0.15
+      },
+      "floors": {
+       "code": 0.1,
+       "docs": 0.1,
+       "instruct": 0.05,
+       "prose": 0.15
+      },
+      "overrides": [
+       {
+        "lane": "prose",
+        "protected_floor": 0.15,
+        "reason": "requested share below protected floor",
+        "requested_share": 0.05,
+        "resolved_share": 0.15
+       }
+      ],
+      "planned": {
+       "code": 0.275,
+       "docs": 0.175,
+       "instruct": 0.4,
+       "prose": 0.15
+      },
+      "requested": {
+       "code": 0.3,
+       "docs": 0.2,
+       "instruct": 0.45,
+       "prose": 0.05
+      },
+      "resolved": {
+       "code": 0.268421,
+       "docs": 0.178947,
+       "instruct": 0.402632,
+       "prose": 0.15
+      },
+      "sequences": {
+       "code": 88,
+       "docs": 56,
+       "instruct": 128,
+       "prose": 48
+      },
+      "stage": "alignment",
+      "steps": [
+       80,
+       120
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "detail": "28 candidates, each with exactly one terminal decision (15 accept / 2 reject / 11 defer, 2 protected-floor override); 13 refused candidates appear in 0 consumption records; every accepted candidate is in the admitted set; rules fired: holdout_contamination, lane_budget_exhausted, meets_policy, protected_floor_override, tokenizer_hash_mismatch",
+   "evidence": [
+    "ledgers/opus_decisions.jsonl",
+    "ledgers/opus_stage_resolutions.json",
+    "ledgers/consumption*.jsonl"
+   ],
+   "id": "opus_audit_trail",
+   "requirement": "OPUS audit trail",
+   "result": "PASS",
+   "values": {
+    "accepted_but_not_admitted": [],
+    "counts": {
+     "accept": 15,
+     "defer": 11,
+     "reject": 2
+    },
+    "duplicate_decisions": [],
+    "n_candidates": 28,
+    "policy_version": "opus-policy-1.3.0",
+    "protected_floor_overrides": [
+     {
+      "candidate": "code-cand-000",
+      "lane": "code",
+      "prior_decision": "defer",
+      "prior_rule": "lane_budget_exhausted",
+      "rationale": "lane 'code' had 11291 admitted candidate tokens against a protected-floor requirement of 16761; promoting a candidate previously deferred by rule 'lane_budget_exhausted'"
+     },
+     {
+      "candidate": "prose-cand-003",
+      "lane": "prose",
+      "prior_decision": "defer",
+      "prior_rule": "lane_budget_exhausted",
+      "rationale": "lane 'prose' had 16092 admitted candidate tokens against a protected-floor requirement of 18432; promoting a candidate previously deferred by rule 'lane_budget_exhausted'"
+     }
+    ],
+    "refused_but_consumed": [],
+    "rules_fired": [
+     "holdout_contamination",
+     "lane_budget_exhausted",
+     "meets_policy",
+     "protected_floor_override",
+     "tokenizer_hash_mismatch"
+    ]
+   }
+  },
+  {
+   "detail": "hash chain verified over 120 records; steps 0..119 each appear exactly once, in order, with no gaps and no duplicate batch ids; branch ledgers verified: exp-instruct",
+   "evidence": [
+    "ledgers/consumption.jsonl"
+   ],
+   "id": "consumption_ledger",
+   "requirement": "Consumption ledger integrity",
+   "result": "PASS",
+   "values": {
+    "branch_chains": {
+     "exp-instruct": {
+      "head": "12bfa6fefdbe497425479e28f852241fe46ce19d96489424f059c9ea876fd17d",
+      "ledger": "consumption_exp-instruct",
+      "n_records": 8,
+      "verified": true
+     }
+    },
+    "chain": {
+     "head": "240cd04494f777e483d131324d34cc303460df5f369f1ef02a2a2f6bd94e3be7",
+     "ledger": "consumption",
+     "n_records": 120,
+     "verified": true
+    },
+    "duplicate_batch_ids": [],
+    "duplicate_steps": [],
+    "gaps": [],
+    "monotonic": true,
+    "n_records": 120
+   }
+  },
+  {
+   "detail": "120 learning records, each joined to its consumption record by both batch id and the consumption record's chain hash; per-lane loss token counts reconcile with the batch composition; mean loss fell from 8.2401 to 6.8307",
+   "evidence": [
+    "ledgers/learning.jsonl",
+    "ledgers/consumption.jsonl"
+   ],
+   "id": "learning_trace",
+   "requirement": "Learning trace linked to source data",
+   "result": "PASS",
+   "values": {
+    "chain": {
+     "head": "2bc2c75cf8c324f834062f618e4923133bdfc7dc71e9aa706db5cc4ebd405319",
+     "ledger": "learning",
+     "n_records": 120,
+     "verified": true
+    },
+    "joined": 120,
+    "loss_first10_mean": 8.240118,
+    "loss_improvement": 1.409433,
+    "loss_last10_mean": 6.830686,
+    "n_records": 120,
+    "per_lane_mean_loss": {
+     "code": 7.277281,
+     "docs": 7.290162,
+     "instruct": 7.379769,
+     "prose": 7.134706
+    },
+    "problems": []
+   }
+  },
+  {
+   "detail": "7 checkpoints: sidecar hashes valid, payload hashes match, each pinned to a ledger offset whose chain head matches the record at that offset; 6 expected-next-batch pins independently recomputed from the mixture plan and found identical",
+   "evidence": [
+    "checkpoints/"
+   ],
+   "id": "checkpoint_binding",
+   "requirement": "Checkpoints bound to ledger offsets",
+   "result": "PASS",
+   "values": {
+    "checkpoints": [
+     {
+      "branch": "exp-instruct",
+      "consumption_offset": 8,
+      "expects": "exp-instruct-b000048",
+      "name": "ckpt_exp-instruct_step000047",
+      "step": 47
+     },
+     {
+      "branch": "main",
+      "consumption_offset": 20,
+      "expects": "main-b000020",
+      "name": "ckpt_main_step000019",
+      "step": 19
+     },
+     {
+      "branch": "main",
+      "consumption_offset": 40,
+      "expects": "main-b000040",
+      "name": "ckpt_main_step000039",
+      "step": 39
+     },
+     {
+      "branch": "main",
+      "consumption_offset": 60,
+      "expects": "main-b000060",
+      "name": "ckpt_main_step000059",
+      "step": 59
+     },
+     {
+      "branch": "main",
+      "consumption_offset": 80,
+      "expects": "main-b000080",
+      "name": "ckpt_main_step000079",
+      "step": 79
+     },
+     {
+      "branch": "main",
+      "consumption_offset": 100,
+      "expects": "main-b000100",
+      "name": "ckpt_main_step000099",
+      "step": 99
+     },
+     {
+      "branch": "main",
+      "consumption_offset": 120,
+      "expects": null,
+      "name": "ckpt_main_step000119",
+      "step": 119
+     }
+    ],
+    "n_checkpoints": 7,
+    "pins_recomputed": 6,
+    "problems": []
+   }
+  },
+  {
+   "detail": "the run was killed with SIGKILL inside step 71 after 72 consumption and 71 learning records had been fsynced. On resume the ledgers were rolled back to the checkpointed offset, orphaning steps [60, 61, 62]..[71] (12 consumption, 11 learning records preserved separately), the run restarted at step 60, and the first batch produced matched the checkpoint's expected batch id, plan hash and content hash. Every orphaned step was re-executed exactly once and the live ledger holds steps 0..119 with no gap and no duplicate.",
+   "evidence": [
+    "crash_marker.json",
+    "ledgers/orphaned_consumption_main.jsonl",
+    "run.log:resume_next_batch_matched",
+    "ledgers/consumption.jsonl"
+   ],
+   "id": "crash_recovery",
+   "requirement": "Crash recovery",
+   "result": "PASS",
+   "values": {
+    "crash_marker": {
+     "batch_id": "main-b000071",
+     "branch": "main",
+     "consumption_records_at_crash": 72,
+     "learning_records_at_crash": 71,
+     "run_id": "run-a",
+     "signal": "SIGKILL",
+     "step": 71
+    },
+    "distinct_steps": 120,
+    "live_steps": 120,
+    "next_batch_match_events": [
+     {
+      "actual_batch_hash": "381da363eb49171c",
+      "actual_batch_id": "main-b000060",
+      "actual_plan_hash": "16dd4287c2db1c72",
+      "expected_batch_hash": "381da363eb49171c",
+      "expected_batch_id": "main-b000060",
+      "expected_plan_hash": "16dd4287c2db1c72"
+     }
+    ],
+    "orphaned_consumption_records": 12,
+    "orphaned_learning_records": 11,
+    "orphaned_steps": [
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71
+    ],
+    "orphaned_steps_reexecution_counts": {
+     "60": 1,
+     "61": 1,
+     "62": 1,
+     "63": 1,
+     "64": 1,
+     "65": 1,
+     "66": 1,
+     "67": 1,
+     "68": 1,
+     "69": 1,
+     "70": 1,
+     "71": 1
+    },
+    "resume_from_step": 60
+   }
+  },
+  {
+   "detail": "steps 24..39 were reconstructed in a separate process from the mixture plan and sealed shards alone: 16 batch ids, plan hashes, content hashes and 186 token spans all identical to the original run; the auditor independently re-verified 4 of them",
+   "evidence": [
+    "replay_report_main.json",
+    "ledgers/consumption.jsonl"
+   ],
+   "id": "replay",
+   "requirement": "Replay of a historical interval",
+   "result": "PASS",
+   "values": {
+    "all_matched": true,
+    "independent_spot_checks": [
+     {
+      "batch_hash_matches": true,
+      "plan_hash_matches": true,
+      "step": 24
+     },
+     {
+      "batch_hash_matches": true,
+      "plan_hash_matches": true,
+      "step": 28
+     },
+     {
+      "batch_hash_matches": true,
+      "plan_hash_matches": true,
+      "step": 32
+     },
+     {
+      "batch_hash_matches": true,
+      "plan_hash_matches": true,
+      "step": 36
+     }
+    ],
+    "interval": [
+     24,
+     40
+    ],
+    "n_compared": 16,
+    "n_mismatches": 0,
+    "sample": [
+     {
+      "batch_hash": {
+       "original": "f41eefb06ffcb18f7d9dc4380658d9addb3bd10b158cb1c902a5db8e1d32be9a",
+       "replay": "f41eefb06ffcb18f7d9dc4380658d9addb3bd10b158cb1c902a5db8e1d32be9a"
+      },
+      "batch_id": {
+       "original": "main-b000024",
+       "replay": "main-b000024"
+      },
+      "matched": true,
+      "n_spans": 14,
+      "plan_hash": {
+       "original": "b021cb59d059119fc710861bb745b53e2baed4bacfb7e28932a5ec52815db488",
+       "replay": "b021cb59d059119fc710861bb745b53e2baed4bacfb7e28932a5ec52815db488"
+      },
+      "spans_identical": true,
+      "step": 24
+     },
+     {
+      "batch_hash": {
+       "original": "f2688fdd3c6a31e353058b0b83d23e62c73b4d8230242a805b04b121bcb2ac81",
+       "replay": "f2688fdd3c6a31e353058b0b83d23e62c73b4d8230242a805b04b121bcb2ac81"
+      },
+      "batch_id": {
+       "original": "main-b000025",
+       "replay": "main-b000025"
+      },
+      "matched": true,
+      "n_spans": 10,
+      "plan_hash": {
+       "original": "3f9d738c93cef99de61edf369b47f4667448e28662a615871a9455d9cded8f5a",
+       "replay": "3f9d738c93cef99de61edf369b47f4667448e28662a615871a9455d9cded8f5a"
+      },
+      "spans_identical": true,
+      "step": 25
+     }
+    ],
+    "spans_checked": 186
+   }
+  },
+  {
+   "detail": "branch exp-instruct was started from checkpoint step 39 of main; its checkpoints record the parent run id and fork step, its ledger chain verifies independently, and its batches diverge from the parent's after the fork point (8 divergent steps)",
+   "evidence": [
+    "fork_report.json",
+    "checkpoints/",
+    "ledgers/consumption_*.jsonl"
+   ],
+   "id": "fork_lineage",
+   "requirement": "Fork from an earlier checkpoint",
+   "result": "PASS",
+   "values": {
+    "branches": [
+     "exp-instruct"
+    ],
+    "forked_checkpoints": [
+     {
+      "branch": "exp-instruct",
+      "fork_from_step": 39,
+      "name": "ckpt_exp-instruct_step000047",
+      "parent_run_id": "run-a"
+     }
+    ],
+    "problems": [],
+    "report": {
+     "branch": "exp-instruct",
+     "branch_steps": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ],
+     "divergent_batches": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ],
+     "diverges_after_fork": true,
+     "example": {
+      "branch_batch_hash": "f3596dc8f1a964a4",
+      "parent_batch_hash": "770632474dc4abfe",
+      "step": 40
+     },
+     "fork_from_step": 39,
+     "identical_batches": [],
+     "overlapping_steps": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ],
+     "parent": "main"
+    }
+   }
+  },
+  {
+   "detail": "main run: 120 steps in 34.0244s -> 6084.671 tokens/s, 5837.936 loss-bearing tokens/s, packing utilisation 0.8424. Every figure was recomputed from the ledgers by the auditor and matched performance.json",
+   "evidence": [
+    "performance.json",
+    "ledgers/"
+   ],
+   "id": "throughput",
+   "requirement": "Throughput and packing efficiency",
+   "result": "PASS",
+   "values": {
+    "declared_headline": {
+     "loss_bearing_tokens_per_second": 5837.936,
+     "packing_utilization": 0.842395,
+     "steps": 120,
+     "tokens_per_second": 6084.671,
+     "wall_time_s": 34.0244
+    },
+    "per_lane": {
+     "code": {
+      "mean_loss": 7.197717,
+      "packing_utilization": 1.0,
+      "real_tokens": 67584,
+      "sequences": 264,
+      "slots": 67584
+     },
+     "docs": {
+      "mean_loss": 7.335641,
+      "packing_utilization": 0.797924,
+      "real_tokens": 44122,
+      "sequences": 216,
+      "slots": 55296
+     },
+     "instruct": {
+      "mean_loss": 7.220571,
+      "packing_utilization": 0.439351,
+      "real_tokens": 21595,
+      "sequences": 192,
+      "slots": 49152
+     },
+     "prose": {
+      "mean_loss": 7.357656,
+      "packing_utilization": 0.999973,
+      "real_tokens": 73726,
+      "sequences": 288,
+      "slots": 73728
+     }
+    },
+    "per_policy": {
+     "bin_pack": {
+      "mean_loss": 7.335641,
+      "packing_utilization": 0.797924,
+      "real_tokens": 44122,
+      "sequences": 216,
+      "slots": 55296
+     },
+     "concat_split": {
+      "mean_loss": 7.281164,
+      "packing_utilization": 0.999986,
+      "real_tokens": 141310,
+      "sequences": 552,
+      "slots": 141312
+     },
+     "single_pad": {
+      "mean_loss": 7.220571,
+      "packing_utilization": 0.439351,
+      "real_tokens": 21595,
+      "sequences": 192,
+      "slots": 49152
+     }
+    },
+    "problems": [],
+    "recomputed": {
+     "exp-instruct": {
+      "loss_bearing_tokens": 13344,
+      "loss_bearing_tokens_per_second": 5492.235,
+      "packing_utilization": 0.84137,
+      "real_tokens": 13785,
+      "tokens_per_second": 5673.745
+     },
+     "main": {
+      "loss_bearing_tokens": 198632,
+      "loss_bearing_tokens_per_second": 5837.936,
+      "packing_utilization": 0.842395,
+      "real_tokens": 207027,
+      "tokens_per_second": 6084.671
+     }
+    }
+   }
+  },
+  {
+   "detail": "a single command produced the whole pipeline: 52 shards, 120 consumed batches over 3 stages, 7 checkpoints, one crash, one resume, one replay, one fork and this audit; 171 structured events logged, 0 FAIL events",
+   "evidence": [
+    "run.log",
+    "events.jsonl",
+    "submission_artifacts/"
+   ],
+   "id": "end_to_end",
+   "requirement": "End-to-end execution",
+   "result": "PASS",
+   "values": {
+    "missing_events": [],
+    "missing_files": [],
+    "n_checkpoints": 7,
+    "n_events": 171,
+    "n_fail_events": 0
+   }
+  }
+ ],
+ "identity": {
+  "config_hash": "932c4099fd5aed50664dc8e5ce60b241857d71b54f1085aa7c792088af42a666",
+  "manifest_index_hash": "a53b83e662f32352f37722cb7060a1419c260e09a2db981e7d0f5b9b789bebb6",
+  "mixture_plan_hash": "874360f2f8a99094ec7ea9a2374413103e640a829edc1b84ae5df09296073c21",
+  "policy_version": "opus-policy-1.3.0",
+  "stream_fingerprint": "ec88069ba7f5f5a3c6130578c70127583a172c3bd190f7ad899da54c55a9c279",
+  "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e"
+ },
+ "overall": "PASS",
+ "schema": "tdes-evidence-1.0",
+ "summary": {
+  "checks": 14,
+  "failed": 0,
+  "passed": 14
+ },
+ "table": [
+  {
+   "check_id": "tokenizer_integrity",
+   "evidence": "Manifest record",
+   "requirement": "Tokenizer integrity",
+   "result": "PASS"
+  },
+  {
+   "check_id": "shard_manifest_integrity",
+   "evidence": "Shard manifests + re-hash",
+   "requirement": "Shards, manifests and sealing",
+   "result": "PASS"
+  },
+  {
+   "check_id": "evaluation_firewall",
+   "evidence": "Blocked-shard event",
+   "requirement": "Evaluation firewall",
+   "result": "PASS"
+  },
+  {
+   "check_id": "packing_correctness",
+   "evidence": "Packed-batch report",
+   "requirement": "Packing, masks and batch correctness",
+   "result": "PASS"
+  },
+  {
+   "check_id": "mixture_compliance",
+   "evidence": "Planned versus actual shares",
+   "requirement": "Mixture schedule and protected floors",
+   "result": "PASS"
+  },
+  {
+   "check_id": "opus_audit_trail",
+   "evidence": "Candidate decision records",
+   "requirement": "OPUS audit trail",
+   "result": "PASS"
+  },
+  {
+   "check_id": "consumption_ledger",
+   "evidence": "Consumption ledger chain",
+   "requirement": "Consumption ledger integrity",
+   "result": "PASS"
+  },
+  {
+   "check_id": "learning_trace",
+   "evidence": "Loss linked to source data",
+   "requirement": "Learning trace linked to source data",
+   "result": "PASS"
+  },
+  {
+   "check_id": "checkpoint_binding",
+   "evidence": "Checkpoint sidecars",
+   "requirement": "Checkpoints bound to ledger offsets",
+   "result": "PASS"
+  },
+  {
+   "check_id": "crash_recovery",
+   "evidence": "Expected and resumed batch ids",
+   "requirement": "Crash recovery",
+   "result": "PASS"
+  },
+  {
+   "check_id": "replay",
+   "evidence": "Original and replay hashes",
+   "requirement": "Replay of a historical interval",
+   "result": "PASS"
+  },
+  {
+   "check_id": "fork_lineage",
+   "evidence": "Branch lineage records",
+   "requirement": "Fork from an earlier checkpoint",
+   "result": "PASS"
+  },
+  {
+   "check_id": "throughput",
+   "evidence": "Performance report",
+   "requirement": "Throughput and packing efficiency",
+   "result": "PASS"
+  },
+  {
+   "check_id": "end_to_end",
+   "evidence": "Execution log",
+   "requirement": "End-to-end execution",
+   "result": "PASS"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "data_sha256": "8610dfcb86147ccd5eb2699117e1b34ea9872c68378a25de132946b9ac26d2fe",
+ "docs": [
+  {
+   "content_sha256": "f1cf7b85fc36b5da249813fc5ab97d9464f8cc1bc817f7146206fa2713e35999",
+   "doc_id": "code-bisect-000",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/bisect.py",
+   "tok_end": 1222,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "38183b3d19f2e261cd4bc32bd6ec96cbc4200701f465ba25c2b3c52d9a5ef85c",
+   "doc_id": "code-csv-000",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/csv.py",
+   "tok_end": 2836,
+   "tok_start": 1222
+  },
+  {
+   "content_sha256": "e928d4289a39c796fb8a01e426c68975d3bad8919e4013bac00547ebe96851e3",
+   "doc_id": "code-csv-001",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/csv.py",
+   "tok_end": 7318,
+   "tok_start": 2836
+  },
+  {
+   "content_sha256": "cf085f9cc6bced74c82169ef7ba9042710fcf6c9a7540b9ab741c89aa07d4e7f",
+   "doc_id": "code-dataclasses-000",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 9144,
+   "tok_start": 7318
+  },
+  {
+   "content_sha256": "a28ebe788f8821f3887ef59d1c14ae4b0d166b50ce204498859acd6bcee326f6",
+   "doc_id": "code-dataclasses-001",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 10282,
+   "tok_start": 9144
+  },
+  {
+   "content_sha256": "80989d287a7e974b389bb990ab699f5378f440c9016e6d1f5a595c03978c717f",
+   "doc_id": "code-dataclasses-002",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/dataclasses.py",
+   "tok_end": 11508,
+   "tok_start": 10282
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "code",
+ "manifest_hash": "4588ecc5afde407b4d062378a2cdbe6ae7055969b0121c4f5f6d93c81639e22b",
+ "n_docs": 6,
+ "n_tokens": 11508,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "code-cand-stale-tokenizer.bin",
+ "shard_id": "code-cand-stale-tokenizer",
+ "split": "train",
+ "tokenizer_hash": "83e1d2b64d841e0a327fe79ba2e069aa05077a64e24ac4b74c8293359dff4236",
+ "tokenizer_version": "tdes-bbpe-1"
+}

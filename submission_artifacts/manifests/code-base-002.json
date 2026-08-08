@@ -1,0 +1,80 @@
+{
+ "data_sha256": "55a7a208ff7ae423eeff3af67248b7149be38cec9d99cef7b6487cd67675d9ca",
+ "docs": [
+  {
+   "content_sha256": "0695be44f82d9f35a69158ef852ff52f86c41536e81931c9d5c0b4d39b965204",
+   "doc_id": "code-heapq-002",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/heapq.py",
+   "tok_end": 1041,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "21669a900e863988081259ebee8bddc1608923b35d9bf18fdd7676da79fbcd5f",
+   "doc_id": "code-heapq-003",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/heapq.py",
+   "tok_end": 3360,
+   "tok_start": 1041
+  },
+  {
+   "content_sha256": "119580848753b251598c073d2b118690c2d6da6fe94f9d992e5ab9d3e405bc46",
+   "doc_id": "code-queue-001",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/queue.py",
+   "tok_end": 4369,
+   "tok_start": 3360
+  },
+  {
+   "content_sha256": "708be03bd2027af86574a0794a103b2f8f69d494e3bd9c15b978f3a1c5c97e0b",
+   "doc_id": "code-shlex-000",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/shlex.py",
+   "tok_end": 7724,
+   "tok_start": 4369
+  },
+  {
+   "content_sha256": "88e30e3d64b133a8b62095ba140a9dc29e380b9e1cd557015430133b1951f78d",
+   "doc_id": "code-statistics-001",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/statistics.py",
+   "tok_end": 8884,
+   "tok_start": 7724
+  },
+  {
+   "content_sha256": "99d8ba02683a1494ff1faabf78feb0ea08b5eea9c9bb2639785b676a8a1f0034",
+   "doc_id": "code-statistics-004",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/statistics.py",
+   "tok_end": 10235,
+   "tok_start": 8884
+  },
+  {
+   "content_sha256": "c43282db1889f93bab6e72ac9895246a555b8edc18231915920a6e566e826264",
+   "doc_id": "code-statistics-005",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Lib/statistics.py",
+   "tok_end": 11060,
+   "tok_start": 10235
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "code",
+ "manifest_hash": "2782e7eb2d388ca725feb4fadd7d353fae0067f3c88d4a8999a724f368024307",
+ "n_docs": 7,
+ "n_tokens": 11060,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "code-base-002.bin",
+ "shard_id": "code-base-002",
+ "split": "train",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

@@ -1,0 +1,170 @@
+{
+ "data_sha256": "2fb0fed12f7024a77c2a524c4dc9e61a8fd526deac49d0f7bd555d02fdba278e",
+ "docs": [
+  {
+   "content_sha256": "fe14504776f149bfc45a67f84f7e4db33050d56a9d2ae3cc38b8c75188aa7706",
+   "doc_id": "docs-datastructures-015",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 75,
+   "tok_start": 0
+  },
+  {
+   "content_sha256": "747a092c972b98fc9161cc704738cda9075c5d3d1f66852c4fc986677cb7133c",
+   "doc_id": "docs-datastructures-017",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 189,
+   "tok_start": 75
+  },
+  {
+   "content_sha256": "1ab3ef2eb812ce1425b29c4907264c209c8459b013c821346ebc53865509c053",
+   "doc_id": "docs-datastructures-021",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 259,
+   "tok_start": 189
+  },
+  {
+   "content_sha256": "0db1a6da1d37ba8c067e23eeb3cf70a3c3ad13b91b6de989569af61cb1cc5904",
+   "doc_id": "docs-datastructures-024",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 358,
+   "tok_start": 259
+  },
+  {
+   "content_sha256": "c355b01f112018a32ee51d983d28ba3e05a352643c6a69649e26c1d5e3241980",
+   "doc_id": "docs-datastructures-028",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 476,
+   "tok_start": 358
+  },
+  {
+   "content_sha256": "e8b9a4b9e9109f35af6301a29809b5bf19b17e605bb96767164e538b60e1b77a",
+   "doc_id": "docs-datastructures-040",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 576,
+   "tok_start": 476
+  },
+  {
+   "content_sha256": "847f3a47626df303f82f12dc8b21e98abebb0774d3ef7d8f887a53bb4826d596",
+   "doc_id": "docs-datastructures-045",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 655,
+   "tok_start": 576
+  },
+  {
+   "content_sha256": "d60d07c180b45fc64553f56a0882abe451d141da8eefc5222b6db34e63f3ee6f",
+   "doc_id": "docs-datastructures-046",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 806,
+   "tok_start": 655
+  },
+  {
+   "content_sha256": "c41579a4f00323fd33e3398f934ad90fa75610ae37dd898e214e1fa12e5a1ec8",
+   "doc_id": "docs-datastructures-047",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 923,
+   "tok_start": 806
+  },
+  {
+   "content_sha256": "2101bc6b7b56d28ad94b486c458a8f47fe6b234fec671bb32bf9331e9df6d165",
+   "doc_id": "docs-datastructures-049",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 1026,
+   "tok_start": 923
+  },
+  {
+   "content_sha256": "a7ffd55811c8f908e55dfcf07a9388943cea8b1b096ff09ed634fd2c55d768ea",
+   "doc_id": "docs-datastructures-059",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 1130,
+   "tok_start": 1026
+  },
+  {
+   "content_sha256": "ec0c44f08b6757e23b36f6d66669a1506567014f082188ba7eabcc844e15643a",
+   "doc_id": "docs-datastructures-064",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/datastructures.rst",
+   "tok_end": 1216,
+   "tok_start": 1130
+  },
+  {
+   "content_sha256": "ce5e93cfb67446fe965d035b605dfe1a7691475b43e82df3b1cfdd7d59d78794",
+   "doc_id": "docs-errors-002",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/errors.rst",
+   "tok_end": 1309,
+   "tok_start": 1216
+  },
+  {
+   "content_sha256": "20dbcc595b31d889ca4a9d480a55e9dc9caec7ec4ee078074bf7b25aab7dbe84",
+   "doc_id": "docs-errors-004",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/errors.rst",
+   "tok_end": 1392,
+   "tok_start": 1309
+  },
+  {
+   "content_sha256": "4b0cd1cba8ab6eaf2959fa6f2ccd63c49da5c931be338ec88b00ff9f496e2e55",
+   "doc_id": "docs-errors-011",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/errors.rst",
+   "tok_end": 1463,
+   "tok_start": 1392
+  },
+  {
+   "content_sha256": "0cf16e0f6b4d30eb1f910f00ab8710674006bb88521fce2380fc715e63072d0e",
+   "doc_id": "docs-errors-013",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/errors.rst",
+   "tok_end": 1530,
+   "tok_start": 1463
+  },
+  {
+   "content_sha256": "c1c5f6c993c0bd39a37c508c8a554852bd5eaffda595ad3d8a26503481b5b1ff",
+   "doc_id": "docs-errors-014",
+   "prompt_tokens": 0,
+   "provenance": "original",
+   "source": "cpython/Doc/tutorial/errors.rst",
+   "tok_end": 1621,
+   "tok_start": 1530
+  }
+ ],
+ "dtype": "<i4",
+ "lane": "docs",
+ "manifest_hash": "a6313621a215b438c716f0a53304239d81ede028231becc709fc525bd9e6b18b",
+ "n_docs": 17,
+ "n_tokens": 1621,
+ "schema": "tdes-shard-manifest-1",
+ "sealed": true,
+ "shard_file": "docs-cand-003.bin",
+ "shard_id": "docs-cand-003",
+ "split": "train",
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokenizer_version": "tdes-bbpe-1"
+}

@@ -1,0 +1,224 @@
+
+==============================================================================
+== TDES-V5  Training Data Execution System  --  full demonstration
+==============================================================================
+2026-08-07T04:09:12.624Z [INFO] demo_started | python=3.11.15 root=/home/claude/tdes-v5 total_steps=120 crash_at=71 replay=[24,40) fork_from=39
+
+==============================================================================
+== PHASE 1  build shards, manifests, firewall, OPUS, mixture
+==============================================================================
+2026-08-07T04:09:14.448Z [INFO] config_frozen | config_hash=932c4099fd5a total_steps=120 seq_len=256 batch_seqs=8
+2026-08-07T04:09:14.495Z [INFO] corpus_scanned | documents=2921 train=2565 val=171 eval=185 planted_contaminants=3
+2026-08-07T04:09:19.216Z [PASS] tokenizer_frozen | vocab=4096 merges=3836 hash=8f804608b5987830 trained_on=train-split-only doc_set_hash=cece4afdd701
+2026-08-07T04:09:19.228Z [PASS] tokenizer_hash_verified | hash=8f804608b5987830 matches=True
+2026-08-07T04:09:20.701Z [INFO] shard_created | shard=code-base-000 lane=code split=train docs=7 tokens=11552 sha=729cdf9ca98f sealed=True
+2026-08-07T04:09:20.703Z [INFO] shard_created | shard=code-base-001 lane=code split=train docs=7 tokens=8495 sha=a1d9f521ab1b sealed=True
+2026-08-07T04:09:20.704Z [INFO] shard_created | shard=code-base-002 lane=code split=train docs=7 tokens=11060 sha=55a7a208ff7a sealed=True
+2026-08-07T04:09:20.704Z [INFO] shard_created | shard=code-base-003 lane=code split=train docs=5 tokens=6492 sha=8a0d6d11e6a3 sealed=True
+2026-08-07T04:09:20.705Z [INFO] shard_created | shard=code-cand-000 lane=code split=train docs=8 tokens=21284 sha=9967ca5dd9d2 sealed=True
+2026-08-07T04:09:20.706Z [INFO] shard_created | shard=code-cand-001 lane=code split=train docs=8 tokens=11291 sha=6e652892b635 sealed=True
+2026-08-07T04:09:20.707Z [INFO] shard_created | shard=code-cand-contaminated lane=code split=train docs=3 tokens=6931 sha=f95f12f2bbc0 sealed=True
+2026-08-07T04:09:20.708Z [INFO] shard_created | shard=code-cand-stale-tokenizer lane=code split=train docs=6 tokens=11508 sha=8610dfcb8614 sealed=True
+2026-08-07T04:09:20.708Z [INFO] shard_created | shard=code-eval-000 lane=code split=eval docs=3 tokens=6931 sha=f95f12f2bbc0 sealed=True
+2026-08-07T04:09:20.709Z [INFO] shard_created | shard=code-val-000 lane=code split=val docs=2 tokens=2315 sha=2fe6a346d555 sealed=True
+2026-08-07T04:09:20.710Z [INFO] shard_created | shard=docs-base-000 lane=docs split=train docs=85 tokens=7484 sha=e6ef4c5e4d86 sealed=True
+2026-08-07T04:09:20.711Z [INFO] shard_created | shard=docs-base-001 lane=docs split=train docs=85 tokens=7676 sha=3629242f280a sealed=True
+2026-08-07T04:09:20.711Z [INFO] shard_created | shard=docs-base-002 lane=docs split=train docs=85 tokens=7856 sha=c89604de828a sealed=True
+2026-08-07T04:09:20.712Z [INFO] shard_created | shard=docs-base-003 lane=docs split=train docs=85 tokens=7949 sha=a7c3db8a712c sealed=True
+2026-08-07T04:09:20.713Z [INFO] shard_created | shard=docs-cand-000 lane=docs split=train docs=17 tokens=1516 sha=a533a03fa1e9 sealed=True
+2026-08-07T04:09:20.714Z [INFO] shard_created | shard=docs-cand-001 lane=docs split=train docs=17 tokens=1515 sha=1bb183652078 sealed=True
+2026-08-07T04:09:20.714Z [INFO] shard_created | shard=docs-cand-002 lane=docs split=train docs=17 tokens=1550 sha=d6292b241dc8 sealed=True
+2026-08-07T04:09:20.715Z [INFO] shard_created | shard=docs-cand-003 lane=docs split=train docs=17 tokens=1621 sha=2fb0fed12f70 sealed=True
+2026-08-07T04:09:20.716Z [INFO] shard_created | shard=docs-cand-004 lane=docs split=train docs=17 tokens=1440 sha=2c27f4ab22d0 sealed=True
+2026-08-07T04:09:20.716Z [INFO] shard_created | shard=docs-cand-005 lane=docs split=train docs=17 tokens=1611 sha=b12a7f80f645 sealed=True
+2026-08-07T04:09:20.717Z [INFO] shard_created | shard=docs-cand-006 lane=docs split=train docs=17 tokens=1822 sha=8a92ce045eff sealed=True
+2026-08-07T04:09:20.718Z [INFO] shard_created | shard=docs-cand-007 lane=docs split=train docs=11 tokens=1000 sha=f30d47658938 sealed=True
+2026-08-07T04:09:20.719Z [INFO] shard_created | shard=docs-eval-000 lane=docs split=eval docs=35 tokens=3052 sha=125b25eb8c44 sealed=True
+2026-08-07T04:09:20.720Z [INFO] shard_created | shard=docs-val-000 lane=docs split=val docs=32 tokens=2963 sha=9f08563d8dd8 sealed=True
+2026-08-07T04:09:20.720Z [INFO] shard_created | shard=instruct-base-000 lane=instruct split=train docs=331 tokens=36428 sha=a4a1c6a03916 sealed=True
+2026-08-07T04:09:20.721Z [INFO] shard_created | shard=instruct-base-001 lane=instruct split=train docs=331 tokens=37900 sha=61ee98965b55 sealed=True
+2026-08-07T04:09:20.722Z [INFO] shard_created | shard=instruct-base-002 lane=instruct split=train docs=331 tokens=33974 sha=1353320fde83 sealed=True
+2026-08-07T04:09:20.723Z [INFO] shard_created | shard=instruct-base-003 lane=instruct split=train docs=331 tokens=38336 sha=70b6d78fc30a sealed=True
+2026-08-07T04:09:20.724Z [INFO] shard_created | shard=instruct-cand-000 lane=instruct split=train docs=55 tokens=4857 sha=31e60491cf90 sealed=True
+2026-08-07T04:09:20.725Z [INFO] shard_created | shard=instruct-cand-001 lane=instruct split=train docs=55 tokens=6140 sha=1c5e6ecbec2a sealed=True
+2026-08-07T04:09:20.726Z [INFO] shard_created | shard=instruct-cand-002 lane=instruct split=train docs=55 tokens=6042 sha=f8e8345cc8e4 sealed=True
+2026-08-07T04:09:20.726Z [INFO] shard_created | shard=instruct-cand-003 lane=instruct split=train docs=55 tokens=4932 sha=e9513fdce2b1 sealed=True
+2026-08-07T04:09:20.727Z [INFO] shard_created | shard=instruct-cand-004 lane=instruct split=train docs=55 tokens=5955 sha=663ca371affc sealed=True
+2026-08-07T04:09:20.728Z [INFO] shard_created | shard=instruct-cand-005 lane=instruct split=train docs=55 tokens=5677 sha=9bafd287edda sealed=True
+2026-08-07T04:09:20.728Z [INFO] shard_created | shard=instruct-cand-006 lane=instruct split=train docs=55 tokens=7439 sha=8acea1653a5d sealed=True
+2026-08-07T04:09:20.729Z [INFO] shard_created | shard=instruct-cand-007 lane=instruct split=train docs=48 tokens=5101 sha=413458ba3607 sealed=True
+2026-08-07T04:09:20.730Z [INFO] shard_created | shard=instruct-eval-000 lane=instruct split=eval docs=124 tokens=15304 sha=ba115edcb934 sealed=True
+2026-08-07T04:09:20.731Z [INFO] shard_created | shard=instruct-val-000 lane=instruct split=val docs=115 tokens=12525 sha=98661dd21ff5 sealed=True
+2026-08-07T04:09:20.732Z [INFO] shard_created | shard=prose-base-000 lane=prose split=train docs=57 tokens=59936 sha=00ae6dcb8b9d sealed=True
+2026-08-07T04:09:20.733Z [INFO] shard_created | shard=prose-base-001 lane=prose split=train docs=57 tokens=62678 sha=c5dc587f9e13 sealed=True
+2026-08-07T04:09:20.733Z [INFO] shard_created | shard=prose-base-002 lane=prose split=train docs=57 tokens=60498 sha=973c901259af sealed=True
+2026-08-07T04:09:20.734Z [INFO] shard_created | shard=prose-base-003 lane=prose split=train docs=56 tokens=61392 sha=34e526141a9e sealed=True
+2026-08-07T04:09:20.734Z [INFO] shard_created | shard=prose-cand-000 lane=prose split=train docs=9 tokens=10042 sha=2809d18ab4b1 sealed=True
+2026-08-07T04:09:20.735Z [INFO] shard_created | shard=prose-cand-001 lane=prose split=train docs=9 tokens=9750 sha=3c52ddf57901 sealed=True
+2026-08-07T04:09:20.736Z [INFO] shard_created | shard=prose-cand-002 lane=prose split=train docs=9 tokens=9472 sha=5302a6bafd46 sealed=True
+2026-08-07T04:09:20.736Z [INFO] shard_created | shard=prose-cand-003 lane=prose split=train docs=9 tokens=9478 sha=b26661ea2167 sealed=True
+2026-08-07T04:09:20.737Z [INFO] shard_created | shard=prose-cand-004 lane=prose split=train docs=9 tokens=9165 sha=6b7cd7eb757e sealed=True
+2026-08-07T04:09:20.738Z [INFO] shard_created | shard=prose-cand-005 lane=prose split=train docs=9 tokens=9592 sha=373efbca8f90 sealed=True
+2026-08-07T04:09:20.739Z [INFO] shard_created | shard=prose-cand-006 lane=prose split=train docs=9 tokens=9640 sha=ef3bf8d05aaf sealed=True
+2026-08-07T04:09:20.739Z [INFO] shard_created | shard=prose-cand-007 lane=prose split=train docs=6 tokens=6500 sha=156dfa8db405 sealed=True
+2026-08-07T04:09:20.740Z [INFO] shard_created | shard=prose-eval-000 lane=prose split=eval docs=23 tokens=24514 sha=b6eb4193ac94 sealed=True
+2026-08-07T04:09:20.741Z [INFO] shard_created | shard=prose-val-000 lane=prose split=val docs=22 tokens=23894 sha=d9e377d9fd90 sealed=True
+2026-08-07T04:09:20.926Z [INFO] shards_created | n_shards=52 n_tokens=734075 candidates=28 index_hash=a53b83e662f3
+2026-08-07T04:09:20.928Z [PASS] shards_sealed | n_shards=52 mode=0444
+2026-08-07T04:09:21.030Z [PASS] manifests_validated | n_shards=52 n_tokens=734075 deep=True index_hash=a53b83e662f32352f37722cb7060a1419c260e09a2db981e7d0f5b9b789bebb6 tokenizer_mismatched_shards=["code-cand-stale-tokenizer"]
+2026-08-07T04:09:21.031Z [PASS] eval_shard_blocked | shard_id=code-eval-000 split=eval lane=code reason=split_not_train n_tokens=6931
+2026-08-07T04:09:21.032Z [PASS] eval_shard_blocked | shard_id=code-val-000 split=val lane=code reason=split_not_train n_tokens=2315
+2026-08-07T04:09:21.033Z [PASS] eval_shard_blocked | shard_id=docs-eval-000 split=eval lane=docs reason=split_not_train n_tokens=3052
+2026-08-07T04:09:21.034Z [PASS] eval_shard_blocked | shard_id=docs-val-000 split=val lane=docs reason=split_not_train n_tokens=2963
+2026-08-07T04:09:21.035Z [PASS] eval_shard_blocked | shard_id=instruct-eval-000 split=eval lane=instruct reason=split_not_train n_tokens=15304
+2026-08-07T04:09:21.035Z [PASS] eval_shard_blocked | shard_id=instruct-val-000 split=val lane=instruct reason=split_not_train n_tokens=12525
+2026-08-07T04:09:21.036Z [PASS] eval_shard_blocked | shard_id=prose-eval-000 split=eval lane=prose reason=split_not_train n_tokens=24514
+2026-08-07T04:09:21.037Z [PASS] eval_shard_blocked | shard_id=prose-val-000 split=val lane=prose reason=split_not_train n_tokens=23894
+2026-08-07T04:09:21.037Z [PASS] eval_firewall_structural | attempted=8 blocked=8 survivors=0
+2026-08-07T04:09:21.038Z [PASS] eval_shard_blocked | shard_id=code-eval-000 split=eval lane=code reason=split_not_train n_tokens=6931
+2026-08-07T04:09:21.039Z [PASS] eval_shard_blocked | shard_id=code-val-000 split=val lane=code reason=split_not_train n_tokens=2315
+2026-08-07T04:09:21.039Z [PASS] eval_shard_blocked | shard_id=docs-eval-000 split=eval lane=docs reason=split_not_train n_tokens=3052
+2026-08-07T04:09:21.040Z [PASS] eval_shard_blocked | shard_id=docs-val-000 split=val lane=docs reason=split_not_train n_tokens=2963
+2026-08-07T04:09:21.041Z [PASS] eval_shard_blocked | shard_id=instruct-eval-000 split=eval lane=instruct reason=split_not_train n_tokens=15304
+2026-08-07T04:09:21.041Z [PASS] eval_shard_blocked | shard_id=instruct-val-000 split=val lane=instruct reason=split_not_train n_tokens=12525
+2026-08-07T04:09:21.042Z [PASS] eval_shard_blocked | shard_id=prose-eval-000 split=eval lane=prose reason=split_not_train n_tokens=24514
+2026-08-07T04:09:21.043Z [PASS] eval_shard_blocked | shard_id=prose-val-000 split=val lane=prose reason=split_not_train n_tokens=23894
+2026-08-07T04:09:21.044Z [INFO] lane_demand_computed | requested={"code":69632,"docs":57344,"instruct":53248,"prose":65536} floor_enforced={"code":67045,"docs":55619,"instruct":49368,"prose":73728}
+2026-08-07T04:09:21.045Z [PASS] eval_contamination_detected | shard=code-cand-contaminated doc=candidate-contaminated-00 sha=343c85556bd2 provenance=copy_of:code-dataclasses-006
+2026-08-07T04:09:21.045Z [PASS] eval_contamination_detected | shard=code-cand-contaminated doc=candidate-contaminated-01 sha=a63ce434d223 provenance=copy_of:code-statistics-002
+2026-08-07T04:09:21.046Z [PASS] eval_contamination_detected | shard=code-cand-contaminated doc=candidate-contaminated-02 sha=243ee563822a provenance=copy_of:code-textwrap-000
+2026-08-07T04:09:21.140Z [PASS] opus_protected_floor_override | candidate=prose-cand-003 lane=prose prior=lane_budget_exhausted admitted_tokens=25570 required=18432
+2026-08-07T04:09:21.141Z [PASS] opus_protected_floor_override | candidate=code-cand-000 lane=code prior=lane_budget_exhausted admitted_tokens=32575 required=16761
+2026-08-07T04:09:21.142Z [INFO] opus_decision | candidate=code-cand-000 lane=code decision=accept rule=protected_floor_override score=0.570873 tokens=21284 override=protected_floor
+2026-08-07T04:09:21.143Z [INFO] opus_decision | candidate=code-cand-001 lane=code decision=accept rule=meets_policy score=0.578593 tokens=11291 override=-
+2026-08-07T04:09:21.143Z [INFO] opus_decision | candidate=code-cand-contaminated lane=code decision=reject rule=holdout_contamination score=0.735581 tokens=6931 override=-
+2026-08-07T04:09:21.144Z [INFO] opus_decision | candidate=code-cand-stale-tokenizer lane=code decision=reject rule=tokenizer_hash_mismatch score=0.472597 tokens=11508 override=-
+2026-08-07T04:09:21.145Z [INFO] opus_decision | candidate=docs-cand-000 lane=docs decision=accept rule=meets_policy score=0.866045 tokens=1516 override=-
+2026-08-07T04:09:21.146Z [INFO] opus_decision | candidate=docs-cand-001 lane=docs decision=accept rule=meets_policy score=0.933676 tokens=1515 override=-
+2026-08-07T04:09:21.146Z [INFO] opus_decision | candidate=docs-cand-002 lane=docs decision=accept rule=meets_policy score=0.881673 tokens=1550 override=-
+2026-08-07T04:09:21.147Z [INFO] opus_decision | candidate=docs-cand-003 lane=docs decision=accept rule=meets_policy score=0.893475 tokens=1621 override=-
+2026-08-07T04:09:21.148Z [INFO] opus_decision | candidate=docs-cand-004 lane=docs decision=accept rule=meets_policy score=0.898159 tokens=1440 override=-
+2026-08-07T04:09:21.149Z [INFO] opus_decision | candidate=docs-cand-005 lane=docs decision=accept rule=meets_policy score=0.931486 tokens=1611 override=-
+2026-08-07T04:09:21.149Z [INFO] opus_decision | candidate=docs-cand-006 lane=docs decision=accept rule=meets_policy score=0.91424 tokens=1822 override=-
+2026-08-07T04:09:21.150Z [INFO] opus_decision | candidate=docs-cand-007 lane=docs decision=accept rule=meets_policy score=0.937816 tokens=1000 override=-
+2026-08-07T04:09:21.151Z [INFO] opus_decision | candidate=instruct-cand-000 lane=instruct decision=defer rule=lane_budget_exhausted score=0.906519 tokens=4857 override=-
+2026-08-07T04:09:21.151Z [INFO] opus_decision | candidate=instruct-cand-001 lane=instruct decision=defer rule=lane_budget_exhausted score=0.945669 tokens=6140 override=-
+2026-08-07T04:09:21.152Z [INFO] opus_decision | candidate=instruct-cand-002 lane=instruct decision=defer rule=lane_budget_exhausted score=0.935923 tokens=6042 override=-
+2026-08-07T04:09:21.153Z [INFO] opus_decision | candidate=instruct-cand-003 lane=instruct decision=defer rule=lane_budget_exhausted score=0.909413 tokens=4932 override=-
+2026-08-07T04:09:21.153Z [INFO] opus_decision | candidate=instruct-cand-004 lane=instruct decision=defer rule=lane_budget_exhausted score=0.90845 tokens=5955 override=-
+2026-08-07T04:09:21.155Z [INFO] opus_decision | candidate=instruct-cand-005 lane=instruct decision=defer rule=lane_budget_exhausted score=0.921772 tokens=5677 override=-
+2026-08-07T04:09:21.156Z [INFO] opus_decision | candidate=instruct-cand-006 lane=instruct decision=accept rule=meets_policy score=0.967223 tokens=7439 override=-
+2026-08-07T04:09:21.156Z [INFO] opus_decision | candidate=instruct-cand-007 lane=instruct decision=accept rule=meets_policy score=0.932519 tokens=5101 override=-
+2026-08-07T04:09:21.157Z [INFO] opus_decision | candidate=prose-cand-000 lane=prose decision=defer rule=lane_budget_exhausted score=0.877418 tokens=10042 override=-
+2026-08-07T04:09:21.158Z [INFO] opus_decision | candidate=prose-cand-001 lane=prose decision=defer rule=lane_budget_exhausted score=0.880914 tokens=9750 override=-
+2026-08-07T04:09:21.159Z [INFO] opus_decision | candidate=prose-cand-002 lane=prose decision=defer rule=lane_budget_exhausted score=0.894076 tokens=9472 override=-
+2026-08-07T04:09:21.159Z [INFO] opus_decision | candidate=prose-cand-003 lane=prose decision=accept rule=protected_floor_override score=0.905178 tokens=9478 override=protected_floor
+2026-08-07T04:09:21.160Z [INFO] opus_decision | candidate=prose-cand-004 lane=prose decision=defer rule=lane_budget_exhausted score=0.881301 tokens=9165 override=-
+2026-08-07T04:09:21.160Z [INFO] opus_decision | candidate=prose-cand-005 lane=prose decision=accept rule=meets_policy score=0.905785 tokens=9592 override=-
+2026-08-07T04:09:21.161Z [INFO] opus_decision | candidate=prose-cand-006 lane=prose decision=defer rule=lane_budget_exhausted score=0.901728 tokens=9640 override=-
+2026-08-07T04:09:21.162Z [INFO] opus_decision | candidate=prose-cand-007 lane=prose decision=accept rule=meets_policy score=0.953288 tokens=6500 override=-
+2026-08-07T04:09:21.166Z [INFO] opus_decisions_recorded | n_candidates=28 counts={"accept":15,"defer":11,"reject":2} n_floor_overrides=2 rules_fired=["holdout_contamination","lane_budget_exhausted","meets_policy","protected_floor_override","tokenizer_hash_mismatch"] policy_version=opus-policy-1.3.0 decision_log_sha=49f369be72fc stage_log_sha=24a68a1ac75b
+2026-08-07T04:09:21.167Z [PASS] opus_decision_coverage | accept=15 reject=2 defer=11 floor_overrides=2
+2026-08-07T04:09:21.168Z [PASS] eval_shard_blocked_at_batch_time | shard=code-eval-000 error=firewall_probe: held-out shard 'code-eval-000' reached a loss-bearing batch
+2026-08-07T04:09:21.168Z [PASS] eval_shard_blocked | mechanism=runtime_assertion shard=code-eval-000
+2026-08-07T04:09:21.169Z [PASS] eval_contamination_scan | planted=3 detected=3 admitted_contaminated=0
+2026-08-07T04:09:21.171Z [INFO] stage_compiled | stage=foundation steps=0-40 planned_shares={"code":0.2,"docs":0.25,"instruct":0.05,"prose":0.5} slot_counts={"code":16,"docs":20,"instruct":4,"prose":40}
+2026-08-07T04:09:21.174Z [INFO] stage_compiled | stage=technical steps=40-80 planned_shares={"code":0.35,"docs":0.25,"instruct":0.15,"prose":0.25} slot_counts={"code":28,"docs":20,"instruct":12,"prose":20}
+2026-08-07T04:09:21.177Z [PASS] protected_floor_enforced | stage=alignment lane=prose requested=0.05 floor=0.15
+2026-08-07T04:09:21.179Z [INFO] stage_compiled | stage=alignment steps=80-120 planned_shares={"code":0.275,"docs":0.175,"instruct":0.4,"prose":0.15} slot_counts={"code":22,"docs":14,"instruct":32,"prose":12}
+2026-08-07T04:09:21.199Z [INFO] packing_plan_built | lane=prose policy=concat_split sequences=1055 fill=1 mean_segments=1.23 plan_hash=f36e33ffecd5
+2026-08-07T04:09:21.201Z [INFO] packing_plan_built | lane=code policy=concat_split sequences=274 fill=1 mean_segments=1.15 plan_hash=4ea00eaf0660
+2026-08-07T04:09:21.202Z [INFO] packing_plan_built | lane=docs policy=bin_pack sequences=211 fill=0.7968 mean_segments=2.227 plan_hash=5fe1f9a8948c
+2026-08-07T04:09:21.204Z [INFO] packing_plan_built | lane=instruct policy=single_pad sequences=1427 fill=0.4178 mean_segments=1 plan_hash=f607b2b52697
+2026-08-07T04:09:21.220Z [PASS] mixture_compiled | stages=3 plan_hash=874360f2f8a99094 period=80 admitted_shards=31
+2026-08-07T04:09:21.225Z [INFO] prepare_complete | tokenizer=8f804608b598 manifest_index=a53b83e662f3 mixture=874360f2f8a9
+
+==============================================================================
+== PHASE 2  train  (this process will be SIGKILLed inside step 71)
+==============================================================================
+2026-08-07T04:09:23.999Z [PASS] system_loaded | shards=52 admitted=31 tokenizer=8f804608b598 mixture=874360f2f8a9 deep_validated=False
+2026-08-07T04:09:25.454Z [INFO] run_started | branch=main from_step=0 params=1345792
+2026-08-07T04:09:25.815Z [STEP] train_step | step=0 stage=foundation loss=8.32747 lr=1.5e-05 util=0.9775 loss_tokens=1989 lanes={"code":2,"docs":2,"prose":4} batch=main-b000000 batch_hash=c77d068cc9cb
+2026-08-07T04:09:28.615Z [STEP] train_step | step=10 stage=foundation loss=8.08017 lr=0.000165 util=0.9971 loss_tokens=2030 lanes={"code":2,"docs":2,"prose":4} batch=main-b000010 batch_hash=0f11e501aac2
+2026-08-07T04:09:31.137Z [PASS] checkpoint_saved | name=ckpt_main_step000019 step=19 consumption_records=20 learning_records=20 expects_next=main-b000020 meta_hash=6c73ad1c7e22
+2026-08-07T04:09:31.398Z [STEP] train_step | step=20 stage=foundation loss=7.87844 lr=0.0003 util=0.9634 loss_tokens=1963 lanes={"code":2,"docs":2,"prose":4} batch=main-b000020 batch_hash=cf02f0838192
+2026-08-07T04:09:34.079Z [STEP] train_step | step=30 stage=foundation loss=7.52842 lr=0.0002927 util=0.9375 loss_tokens=1909 lanes={"code":2,"docs":2,"prose":4} batch=main-b000030 batch_hash=36a0584c79e6
+2026-08-07T04:09:36.521Z [PASS] checkpoint_saved | name=ckpt_main_step000039 step=39 consumption_records=40 learning_records=40 expects_next=main-b000040 meta_hash=906bb8ba4287
+2026-08-07T04:09:36.773Z [STEP] train_step | step=40 stage=technical loss=7.35188 lr=0.0002714 util=0.8916 loss_tokens=1795 lanes={"code":3,"docs":2,"instruct":1,"prose":2} batch=main-b000040 batch_hash=770632474dc4
+2026-08-07T04:09:39.578Z [STEP] train_step | step=50 stage=technical loss=7.13682 lr=0.0002382 util=0.9688 loss_tokens=1937 lanes={"code":3,"docs":2,"instruct":1,"prose":2} batch=main-b000050 batch_hash=474554d89aac
+2026-08-07T04:09:42.251Z [PASS] checkpoint_saved | name=ckpt_main_step000059 step=59 consumption_records=60 learning_records=60 expects_next=main-b000060 meta_hash=4b1697a1705c
+2026-08-07T04:09:42.533Z [STEP] train_step | step=60 stage=technical loss=6.98771 lr=0.0001964 util=0.8408 loss_tokens=1664 lanes={"code":3,"docs":2,"instruct":1,"prose":2} batch=main-b000060 batch_hash=381da363eb49
+2026-08-07T04:09:45.185Z [STEP] train_step | step=70 stage=technical loss=6.95642 lr=0.00015 util=0.8867 loss_tokens=1785 lanes={"code":3,"docs":2,"instruct":1,"prose":2} batch=main-b000070 batch_hash=da706c1e3b4a
+2026-08-07T04:09:45.189Z [WARN] crash_simulated | run_id=run-a branch=main step=71 batch_id=main-b000071 consumption_records_at_crash=72 learning_records_at_crash=71 signal=SIGKILL
+2026-08-07T04:09:45.241Z [PASS] crash_confirmed | killed_by=SIGKILL step=71 consumption_records_at_crash=72 learning_records_at_crash=71
+
+==============================================================================
+== PHASE 3  resume from the last checkpoint
+==============================================================================
+2026-08-07T04:09:47.170Z [PASS] system_loaded | shards=52 admitted=31 tokenizer=8f804608b598 mixture=874360f2f8a9 deep_validated=False
+2026-08-07T04:09:48.786Z [PASS] checkpoint_loaded | name=ckpt_main_step000059 step=59 model_state_hash=461229cf43047aa2 pt_sha=f0f6684815a0
+2026-08-07T04:09:48.797Z [INFO] ledger_rolled_back | consumption_kept=60 consumption_dropped=12 learning_kept=60 learning_dropped=11 dropped_steps=[60,61,62,63,64,65,66,67,68,69,70,71] torn_writes_recovered=0
+2026-08-07T04:09:48.798Z [INFO] run_resumed | branch=main from_step=60 expected_batch=main-b000060
+2026-08-07T04:09:48.802Z [PASS] resume_next_batch_matched | expected_batch_id=main-b000060 actual_batch_id=main-b000060 expected_plan_hash=16dd4287c2db1c72 actual_plan_hash=16dd4287c2db1c72 expected_batch_hash=381da363eb49171c actual_batch_hash=381da363eb49171c
+2026-08-07T04:09:49.209Z [STEP] train_step | step=60 stage=technical loss=6.98771 lr=0.0001964 util=0.8408 loss_tokens=1664 lanes={"code":3,"docs":2,"instruct":1,"prose":2} batch=main-b000060 batch_hash=381da363eb49
+2026-08-07T04:09:52.123Z [STEP] train_step | step=70 stage=technical loss=6.95642 lr=0.00015 util=0.8867 loss_tokens=1785 lanes={"code":3,"docs":2,"instruct":1,"prose":2} batch=main-b000070 batch_hash=da706c1e3b4a
+2026-08-07T04:09:54.978Z [PASS] checkpoint_saved | name=ckpt_main_step000079 step=79 consumption_records=80 learning_records=80 expects_next=main-b000080 meta_hash=d17bfdace533
+2026-08-07T04:09:55.292Z [STEP] train_step | step=80 stage=alignment loss=6.94882 lr=0.0001036 util=0.6919 loss_tokens=1333 lanes={"code":2,"docs":2,"instruct":3,"prose":1} batch=main-b000080 batch_hash=ad2aa19b045e
+2026-08-07T04:09:58.261Z [STEP] train_step | step=90 stage=alignment loss=6.94279 lr=6.18e-05 util=0.7778 loss_tokens=1502 lanes={"code":2,"docs":2,"instruct":3,"prose":1} batch=main-b000090 batch_hash=925532f6e35e
+2026-08-07T04:10:01.075Z [PASS] checkpoint_saved | name=ckpt_main_step000099 step=99 consumption_records=100 learning_records=100 expects_next=main-b000100 meta_hash=50c17c85b8c8
+2026-08-07T04:10:01.395Z [STEP] train_step | step=100 stage=alignment loss=6.94786 lr=2.86e-05 util=0.749 loss_tokens=1445 lanes={"code":2,"docs":2,"instruct":3,"prose":1} batch=main-b000100 batch_hash=c616f85c4ace
+2026-08-07T04:10:04.376Z [STEP] train_step | step=110 stage=alignment loss=6.86419 lr=7.3e-06 util=0.748 loss_tokens=1407 lanes={"code":2,"docs":2,"instruct":3,"prose":1} batch=main-b000110 batch_hash=3b4b80ebf389
+2026-08-07T04:10:07.031Z [STEP] train_step | step=119 stage=alignment loss=6.76089 lr=1e-07 util=0.7607 loss_tokens=1399 lanes={"code":2,"docs":2,"instruct":3,"prose":1} batch=main-b000119 batch_hash=62ecd8cbb6ff
+2026-08-07T04:10:07.388Z [PASS] checkpoint_saved | name=ckpt_main_step000119 step=119 consumption_records=120 learning_records=120 expects_next=None meta_hash=098959a74162
+2026-08-07T04:10:07.390Z [INFO] batches_packed | branch=main batches=60 sequences=480 slots=122880 real_tokens=95876 loss_tokens=89689 mean_utilization=0.780241 first_step=60 last_step=119
+2026-08-07T04:10:07.403Z [PASS] ledger_chain_verified | branch=main consumption=120 learning=120
+
+==============================================================================
+== REPLAY  branch=main steps [24, 40)
+==============================================================================
+2026-08-07T04:10:10.723Z [PASS] system_loaded | shards=52 admitted=31 tokenizer=8f804608b598 mixture=874360f2f8a9 deep_validated=False
+2026-08-07T04:10:10.759Z [PASS] replay_hash_matched | branch=main interval=[24,40) steps=16 spans=186 report=replay_report_main.json
+2026-08-07T04:10:10.760Z [INFO] historical_stream_replayed | branch=main steps=16
+
+==============================================================================
+== PHASE 5  fork branch 'exp-instruct' from checkpoint step 39
+==============================================================================
+2026-08-07T04:10:13.685Z [PASS] system_loaded | shards=52 admitted=31 tokenizer=8f804608b598 mixture=874360f2f8a9 deep_validated=False
+2026-08-07T04:10:15.399Z [PASS] branch_forked | branch=exp-instruct parent=main parent_run_id=run-a from_checkpoint=ckpt_main_step000039 from_step=39 model_state_hash=06cef52bb7a04934
+2026-08-07T04:10:15.793Z [STEP] train_step | step=40 stage=technical loss=7.39776 lr=0.0002714 util=0.8438 loss_tokens=1675 lanes={"code":3,"docs":2,"instruct":1,"prose":2} batch=exp-instruct-b0000 batch_hash=f3596dc8f1a9
+2026-08-07T04:10:17.859Z [STEP] train_step | step=47 stage=technical loss=7.23881 lr=0.0002492 util=0.8335 loss_tokens=1584 lanes={"code":2,"docs":2,"instruct":2,"prose":2} batch=exp-instruct-b0000 batch_hash=d528c0f2c103
+2026-08-07T04:10:18.014Z [PASS] checkpoint_saved | name=ckpt_exp-instruct_step000047 step=47 consumption_records=8 learning_records=8 expects_next=exp-instruct-b000048 meta_hash=05a844b65227
+2026-08-07T04:10:18.016Z [INFO] batches_packed | branch=exp-instruct batches=8 sequences=64 slots=16384 real_tokens=13785 loss_tokens=13344 mean_utilization=0.84137 first_step=40 last_step=47
+2026-08-07T04:10:18.017Z [PASS] ledger_chain_verified | branch=exp-instruct consumption=8 learning=8
+2026-08-07T04:10:21.415Z [INFO] branch_compared | parent=main branch=exp-instruct overlapping=8 divergent=8
+2026-08-07T04:10:21.417Z [PASS] branch_diverged | parent=main branch=exp-instruct fork_step=39 divergent_steps=8 example={"branch_batch_hash":"f3596dc8f1a964a4","parent_batch_hash":"770632474dc4abfe","step":40}
+
+==============================================================================
+== PHASE 6  measure throughput and packing efficiency
+==============================================================================
+2026-08-07T04:10:21.439Z [PASS] performance_measured | steps=120 wall_time_s=34.0244 tokens_per_second=6084.67 loss_bearing_tokens_per_second=5837.94 packing_utilization=0.842395
+
+==============================================================================
+== AUDIT  recompute every claim from the artifacts
+==============================================================================
+2026-08-07T04:10:21.618Z [PASS] audit_tokenizer_integrity | detail=tokenizer.json re-hashes to 8f804608b5987830, matching the manifest index; trained on the train split only; 1 shard(s) carry a different tokenizer hash and ever
+2026-08-07T04:10:21.678Z [PASS] audit_shard_manifest_integrity | detail=52/52 shards re-hashed byte for byte against their manifests; document spans tile every shard exactly; all files sealed 0444; manifest index hash recomputes to 
+2026-08-07T04:10:21.684Z [PASS] audit_evaluation_firewall | detail=8/8 held-out shards refused structurally; the runtime assertion raised on a deliberate probe; 3 planted contaminant document(s) detected by content hash and 0 a
+2026-08-07T04:10:21.806Z [PASS] audit_packing_correctness | detail=20 batches re-materialised from sealed shards: 160 sequences, 239 segments, 35177 real tokens. Attention is block-diagonal and causal, position ids restart at e
+2026-08-07T04:10:21.808Z [PASS] audit_mixture_compliance | detail=realised lane shares equal the apportioned plan exactly in all 3 stages; every lane stayed at or above its protected floor; 1 floor override(s) recorded, each r
+2026-08-07T04:10:21.810Z [PASS] audit_opus_audit_trail | detail=28 candidates, each with exactly one terminal decision (15 accept / 2 reject / 11 defer, 2 protected-floor override); 13 refused candidates appear in 0 consumpt
+2026-08-07T04:10:21.825Z [PASS] audit_consumption_ledger | detail=hash chain verified over 120 records; steps 0..119 each appear exactly once, in order, with no gaps and no duplicate batch ids; branch ledgers verified: exp-ins
+2026-08-07T04:10:21.832Z [PASS] audit_learning_trace | detail=120 learning records, each joined to its consumption record by both batch id and the consumption record's chain hash; per-lane loss token counts reconcile with 
+2026-08-07T04:10:22.172Z [PASS] audit_checkpoint_binding | detail=7 checkpoints: sidecar hashes valid, payload hashes match, each pinned to a ledger offset whose chain head matches the record at that offset; 6 expected-next-ba
+2026-08-07T04:10:22.175Z [PASS] audit_crash_recovery | detail=the run was killed with SIGKILL inside step 71 after 72 consumption and 71 learning records had been fsynced. On resume the ledgers were rolled back to the chec
+2026-08-07T04:10:22.183Z [PASS] audit_replay | detail=steps 24..39 were reconstructed in a separate process from the mixture plan and sealed shards alone: 16 batch ids, plan hashes, content hashes and 186 token spa
+2026-08-07T04:10:22.187Z [PASS] audit_fork_lineage | detail=branch exp-instruct was started from checkpoint step 39 of main; its checkpoints record the parent run id and fork step, its ledger chain verifies independently
+2026-08-07T04:10:22.199Z [PASS] audit_throughput | detail=main run: 120 steps in 34.0244s -> 6084.671 tokens/s, 5837.936 loss-bearing tokens/s, packing utilisation 0.8424. Every figure was recomputed from the ledgers b
+2026-08-07T04:10:22.200Z [PASS] audit_end_to_end | detail=a single command produced the whole pipeline: 52 shards, 120 consumed batches over 3 stages, 7 checkpoints, one crash, one resume, one replay, one fork and this
+2026-08-07T04:10:22.536Z [INFO] audit_completed | checks=14 passed=14 failed=0 overall=PASS
+2026-08-07T04:10:22.537Z [PASS] audit_completed | checks=14 overall=PASS
+
+==============================================================================
+== RESULT
+==============================================================================
+2026-08-07T04:10:22.542Z [INFO] demo_finished | wall_time_s=69.93 overall=PASS checks=14 passed=14 failed=0

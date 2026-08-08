@@ -1,0 +1,54 @@
+{
+ "branch": "main",
+ "config_hash": "932c4099fd5aed50664dc8e5ce60b241857d71b54f1085aa7c792088af42a666",
+ "expected_next_batch": {
+  "batch_hash": "381da363eb49171c5236813e82de2e5e893fa15bd75308a4050067d91543fa49",
+  "batch_id": "main-b000060",
+  "first_span": {
+   "doc_id": "code-queue-000",
+   "pos_offset": 1999,
+   "shard_id": "code-cand-001",
+   "tok_end": 3581,
+   "tok_start": 3325,
+   "truncated": false
+  },
+  "lane_counts": {
+   "code": 3,
+   "docs": 2,
+   "instruct": 1,
+   "prose": 2
+  },
+  "plan_hash": "16dd4287c2db1c721891b1f268fb60a04d32c0ceb16448f12dfd0612f845c3c3",
+  "step": 60
+ },
+ "fork_from_step": null,
+ "ledger_offsets": {
+  "consumption": {
+   "count": 60,
+   "head": "5905050408f0646fb88fed79cc5495b783b98e0350cc9d56cec40654d94a3314",
+   "ledger": "consumption_main"
+  },
+  "learning": {
+   "count": 60,
+   "head": "768473d0bd34ece2e91a3d4dbf64d158c82a712cc8dfed3d105741cf046caa40",
+   "ledger": "learning_main"
+  }
+ },
+ "loss_tokens_seen": 108943,
+ "manifest_index_hash": "a53b83e662f32352f37722cb7060a1419c260e09a2db981e7d0f5b9b789bebb6",
+ "meta_hash": "4b1697a1705c2b924b04940202bc53c7efad6b1e4628717c53f27b61d53c22fb",
+ "mixture_plan_hash": "874360f2f8a99094ec7ea9a2374413103e640a829edc1b84ae5df09296073c21",
+ "model_state_hash": "461229cf43047aa2934bfd8d8bc62df2eabbbb3b136e95bb5b036d142ac11a7c",
+ "name": "ckpt_main_step000059",
+ "next_step": 60,
+ "optim_state_hash": "f51dfe77dcb9a1798471b0025b5ac05a83df2abf673b0fec5793c2ba00663f5c",
+ "parent_run_id": null,
+ "pt_file": "ckpt_main_step000059.pt",
+ "pt_sha256": "f0f6684815a0605fe8f71b638ecb064bac9179a17502fd50c18b80b8b3e695c5",
+ "run_id": "run-a",
+ "schema": "tdes-checkpoint-1",
+ "stage": "technical",
+ "step": 59,
+ "tokenizer_hash": "8f804608b5987830eb433ebe599be5547da5de334dd4e2e09995b65f984a499e",
+ "tokens_seen": 111151
+}
